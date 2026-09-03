@@ -1,10 +1,12 @@
 'use client'
 
 import { Check } from 'lucide-react'
+import { SiteContent } from '@/lib/content'
 
 interface Props {
   locale: string
   messages: Record<string, unknown>
+  content: SiteContent
 }
 
 const WHATSAPP_NUMBER = '905445715543'
@@ -13,10 +15,10 @@ function getWhatsappUrl(msg: string) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`
 }
 
-export default function Packages({ locale, messages }: Props) {
+export default function Packages({ locale, messages, content }: Props) {
   const t = messages.packages as Record<string, unknown>
   const features = t.features as Record<string, string>
-  const items = t.items as Array<{
+  const msgItems = t.items as Array<{
     id: string
     name: string
     color: string
@@ -28,6 +30,20 @@ export default function Packages({ locale, messages }: Props) {
     whatsapp_msg: string
   }>
   const currency = t.currency as string
+
+  // content.packages'tan fiyat/süre/açıklama/tag/whatsapp_msg al, yoksa messages'a düş
+  const contentMap = Object.fromEntries(content.packages.map(p => [p.id, p]))
+  const items = msgItems.map(pkg => {
+    const c = contentMap[pkg.id]
+    return c ? {
+      ...pkg,
+      price: locale === 'tr' ? c.price : c.priceEur,
+      duration: c.duration || pkg.duration,
+      description: c.description || pkg.description,
+      tag: c.tag || pkg.tag,
+      whatsapp_msg: c.whatsapp_msg || pkg.whatsapp_msg,
+    } : pkg
+  })
 
   const colorMap: Record<string, string> = {
     gray: 'border-gray-600',

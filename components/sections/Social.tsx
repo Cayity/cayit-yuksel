@@ -122,35 +122,58 @@ export default function Social({ locale, messages, content }: Props) {
 
           {/* Sağ — Fotoğraf grid */}
           {photos.length > 0 && (
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '4px' }}>
-              {photos.slice(0, 6).map((photo, i) => (
-                <a
-                  key={i}
-                  href={instagram?.url || '#'}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{ position: 'relative', aspectRatio: '1', display: 'block', overflow: 'hidden', background: '#111' }}
-                >
-                  <Image
-                    src={photo}
-                    alt={`Sosyal medya fotoğrafı ${i + 1}`}
-                    fill
-                    style={{ objectFit: 'cover', transition: 'transform 0.4s' }}
-                    sizes="200px"
-                  />
-                  {/* Overlay */}
-                  <div style={{
-                    position: 'absolute', inset: 0,
-                    background: 'rgba(0,0,0,0)',
-                    transition: 'background 0.3s',
-                    display: 'flex', alignItems: 'center', justifyContent: 'center',
-                  }}
-                    className="social-photo-overlay"
+            <div>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '4px' }}>
+                {photos.slice(-6).map((photo, i) => (
+                  <a
+                    key={i}
+                    href={instagram?.url || '#'}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{ position: 'relative', aspectRatio: '1', display: 'block', overflow: 'hidden', background: '#111' }}
                   >
-                    <InstagramIcon size={28} />
-                  </div>
-                </a>
-              ))}
+                    <Image
+                      src={photo}
+                      alt={`Sosyal medya fotoğrafı ${i + 1}`}
+                      fill
+                      style={{ objectFit: 'cover', transition: 'transform 0.4s' }}
+                      sizes="200px"
+                    />
+                    <div style={{
+                      position: 'absolute', inset: 0,
+                      background: 'rgba(0,0,0,0)',
+                      transition: 'background 0.3s',
+                      display: 'flex', alignItems: 'center', justifyContent: 'center',
+                    }}
+                      className="social-photo-overlay"
+                    >
+                      <InstagramIcon size={28} />
+                    </div>
+                  </a>
+                ))}
+              </div>
+              {photos.length > 0 && (
+                <div style={{ textAlign: 'center', marginTop: '16px' }}>
+                  <a
+                    href={`/${locale}/galeri`}
+                    style={{
+                      display: 'inline-flex', alignItems: 'center', gap: '8px',
+                      background: 'transparent', border: '1px solid rgba(255,255,255,0.3)',
+                      color: 'white', fontWeight: 700, fontSize: '12px',
+                      letterSpacing: '0.1em', textTransform: 'uppercase',
+                      padding: '10px 24px', textDecoration: 'none',
+                      transition: 'border-color 0.2s, color 0.2s',
+                    }}
+                    onMouseEnter={e => { (e.currentTarget as HTMLElement).style.borderColor = '#dc2626'; (e.currentTarget as HTMLElement).style.color = '#dc2626' }}
+                    onMouseLeave={e => { (e.currentTarget as HTMLElement).style.borderColor = 'rgba(255,255,255,0.3)'; (e.currentTarget as HTMLElement).style.color = 'white' }}
+                  >
+                    TÜM GALERİ
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3">
+                      <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                    </svg>
+                  </a>
+                </div>
+              )}
             </div>
           )}
         </div>

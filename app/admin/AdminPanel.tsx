@@ -402,8 +402,67 @@ export default function AdminPanel({ initialContent }: Props) {
                 </div>
               </Card>
 
+              <Card title="YouTube Shorts">
+                <p style={{ color: '#6b7280', fontSize: '12px', marginBottom: '16px' }}>
+                  YouTube Shorts URL&apos;lerini gir. Thumbnail otomatik çekilir. Başlık isteğe bağlı.
+                </p>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', marginBottom: '16px' }}>
+                  {(content.youtubeShorts || []).map((short, i) => (
+                    <div key={i} style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
+                      <input
+                        style={{ ...inp, flex: 2 }}
+                        placeholder="https://youtube.com/shorts/..."
+                        value={short.url}
+                        onChange={(e) => {
+                          const updated = [...(content.youtubeShorts || [])]
+                          updated[i] = { ...short, url: e.target.value }
+                          update('youtubeShorts', updated)
+                        }}
+                      />
+                      <input
+                        style={{ ...inp, flex: 1 }}
+                        placeholder="Başlık (isteğe bağlı)"
+                        value={short.title}
+                        onChange={(e) => {
+                          const updated = [...(content.youtubeShorts || [])]
+                          updated[i] = { ...short, title: e.target.value }
+                          update('youtubeShorts', updated)
+                        }}
+                      />
+                      <button
+                        onClick={() => update('youtubeShorts', (content.youtubeShorts || []).filter((_, idx) => idx !== i))}
+                        style={{ background: 'rgba(220,38,38,0.15)', border: '1px solid rgba(220,38,38,0.3)', color: '#ef4444', padding: '8px', borderRadius: '4px', cursor: 'pointer', flexShrink: 0 }}
+                      >
+                        <Trash2 size={14} />
+                      </button>
+                    </div>
+                  ))}
+                </div>
+                {(content.youtubeShorts || []).length < 12 && (
+                  <button
+                    onClick={() => update('youtubeShorts', [...(content.youtubeShorts || []), { url: '', title: '' }])}
+                    style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '10px 16px', background: 'rgba(255,255,255,0.05)', border: '1px dashed rgba(255,255,255,0.2)', color: '#9ca3af', borderRadius: '6px', cursor: 'pointer', fontSize: '13px' }}
+                  >
+                    <Plus size={14} /> Short Ekle (max 12)
+                  </button>
+                )}
+              </Card>
+
+              <Card title="Galeri Sayfası Başlığı">
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+                  <div>
+                    <label style={lbl}>Türkçe Başlık</label>
+                    <input style={inp} value={content.galleryTitle?.tr || ''} onChange={(e) => update('galleryTitle.tr', e.target.value)} placeholder="SOSYAL MEDYA GALERİSİ" />
+                  </div>
+                  <div>
+                    <label style={lbl}>İngilizce Başlık</label>
+                    <input style={inp} value={content.galleryTitle?.en || ''} onChange={(e) => update('galleryTitle.en', e.target.value)} placeholder="SOCIAL MEDIA GALLERY" />
+                  </div>
+                </div>
+              </Card>
+
               <Card title="Sosyal Medya Fotoğrafları (Grid)">
-                <p style={{ color: '#6b7280', fontSize: '12px', marginBottom: '16px' }}>En fazla 6 fotoğraf gösterilir. Sosyal medya bölümünde Instagram grid görünümü için kullanılır.</p>
+                <p style={{ color: '#6b7280', fontSize: '12px', marginBottom: '16px' }}>İstediğin kadar fotoğraf ekleyebilirsin. Ana sayfada en son yüklenen 6 fotoğraf gösterilir, tamamı Galeri sayfasında yer alır.</p>
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '8px', marginBottom: '16px' }}>
                   {(content.socialPhotos || []).map((photo, i) => (
                     <div key={i} style={{ position: 'relative', aspectRatio: '1', background: '#1a1a1a', borderRadius: '4px', overflow: 'hidden' }}>
@@ -416,7 +475,7 @@ export default function AdminPanel({ initialContent }: Props) {
                       </button>
                     </div>
                   ))}
-                  {(content.socialPhotos || []).length < 6 && (
+                  {true && (
                     <label style={{ aspectRatio: '1', background: '#1a1a1a', border: '1px dashed rgba(255,255,255,0.15)', borderRadius: '4px', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', flexDirection: 'column', gap: '4px', color: '#6b7280' }}>
                       <Upload size={20} />
                       <span style={{ fontSize: '10px' }}>Ekle</span>
@@ -835,6 +894,7 @@ export default function AdminPanel({ initialContent }: Props) {
                 { key: 'seo.faq',      label: 'SSS' },
                 { key: 'seo.contact',  label: 'İletişim' },
                 { key: 'seo.apply',    label: 'Başvuru' },
+                { key: 'seo.galeri',   label: 'Galeri' },
               ] as const).map(({ key, label }) => {
                 const page = getDeep(content, key) as { titleTR: string; titleEN: string; descTR: string; descEN: string }
                 return (

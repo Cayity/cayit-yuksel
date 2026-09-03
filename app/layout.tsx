@@ -29,6 +29,14 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const { gaId } = await getContent()
   return (
     <html lang={locale} className={`${bebasNeue.variable} ${inter.variable}`}>
+      <head>
+        {/* eslint-disable-next-line @next/next/no-sync-scripts */}
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8789240281773913"
+          crossOrigin="anonymous"
+        />
+      </head>
       <body>
         {children}
         <Analytics gaId={gaId} />

@@ -63,6 +63,7 @@ export default function Navbar({ locale, messages, content }: Props) {
 
   const links = [
     { label: t.home,     href: `/${locale}` },
+    { label: t.gallery,  href: `/${locale}/galeri` },
     { label: t.about,    href: `/${locale}/hakkimda` },
     { label: t.packages, href: `/${locale}/paketler` },
     { label: t.apply,    href: `/${locale}/basvuru` },
@@ -96,7 +97,7 @@ export default function Navbar({ locale, messages, content }: Props) {
             ) : (
               <>
                 <div style={{ width: '36px', height: '36px', background: 'linear-gradient(135deg, #dc2626 0%, #ff4444 60%, #ff6b35 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 900, color: 'white', fontSize: '18px', borderRadius: '2px', flexShrink: 0 }}>CY</div>
-                <span style={{ fontFamily: 'var(--font-bebas), "Bebas Neue", sans-serif', color: 'white', fontSize: '36px', letterSpacing: '0.08em', lineHeight: 1, fontWeight: 900 }}>CAYİT YÜKSEL</span>
+                <span className="navbar-logo-text" style={{ fontFamily: 'var(--font-bebas), "Bebas Neue", sans-serif', color: 'white', fontSize: '36px', letterSpacing: '0.08em', lineHeight: 1, fontWeight: 900 }}>CAYİT YÜKSEL</span>
               </>
             )}
           </Link>
@@ -109,25 +110,28 @@ export default function Navbar({ locale, messages, content }: Props) {
           </div>
 
           {/* Sağ taraf */}
-          <div style={{ display: 'flex', alignItems: 'center', gap: '12px', flexShrink: 0 }}>
-            {/* Dil toggle */}
-            <Link
-              href={`/${otherLocale}`}
-              style={{ fontSize: '11px', fontWeight: 800, color: 'white', border: '1px solid rgba(255,255,255,0.4)', padding: '4px 8px', textDecoration: 'none', letterSpacing: '0.06em', transition: 'border-color 0.2s' }}
-              onMouseEnter={e => { (e.currentTarget as HTMLElement).style.borderColor = 'white' }}
-              onMouseLeave={e => { (e.currentTarget as HTMLElement).style.borderColor = 'rgba(255,255,255,0.4)' }}
-            >
-              {otherLocale.toUpperCase()}
-            </Link>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexShrink: 0 }}>
+            {/* EN + Instagram grubu */}
+            <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+              {/* Dil toggle */}
+              <Link
+                href={`/${otherLocale}`}
+                style={{ fontSize: '11px', fontWeight: 800, color: 'white', border: '1px solid rgba(255,255,255,0.4)', padding: '4px 8px', textDecoration: 'none', letterSpacing: '0.06em', transition: 'border-color 0.2s' }}
+                onMouseEnter={e => { (e.currentTarget as HTMLElement).style.borderColor = 'white' }}
+                onMouseLeave={e => { (e.currentTarget as HTMLElement).style.borderColor = 'rgba(255,255,255,0.4)' }}
+              >
+                {otherLocale.toUpperCase()}
+              </Link>
 
-            {/* Instagram — her ekranda görünür */}
-            <a href="https://instagram.com/cayit.yuksel" target="_blank" rel="noopener noreferrer"
-              style={{ color: 'white', transition: 'opacity 0.2s', lineHeight: 0 }}
-              onMouseEnter={e => (e.currentTarget.style.opacity = '0.7')}
-              onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
-            >
-              <InstagramIcon size={18} />
-            </a>
+              {/* Instagram — her ekranda görünür */}
+              <a href="https://instagram.com/cayit.yuksel" target="_blank" rel="noopener noreferrer"
+                style={{ color: 'white', transition: 'opacity 0.2s', lineHeight: 0 }}
+                onMouseEnter={e => (e.currentTarget.style.opacity = '0.7')}
+                onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
+              >
+                <InstagramIcon size={18} />
+              </a>
+            </div>
 
             {/* Desktop CTA — sadece lg ve üzeri */}
             <a href={`/${locale}/basvuru`} className="btn-primary navbar-cta" style={{ fontSize: '12px', padding: '10px 18px', clipPath: 'none' }}>
@@ -215,6 +219,10 @@ export default function Navbar({ locale, messages, content }: Props) {
         .navbar-hamburger { display: flex; }
         .navbar-overlay { display: flex; }
         .navbar-nav { padding: 0 20px !important; }
+        .navbar-logo-text { font-size: 28px !important; }
+        @media (min-width: 380px) {
+          .navbar-logo-text { font-size: 36px !important; }
+        }
         @media (min-width: 1024px) {
           .navbar-links     { display: flex; }
           .navbar-cta       { display: inline-flex !important; }

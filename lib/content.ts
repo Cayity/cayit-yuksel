@@ -63,6 +63,8 @@ export interface SiteContent {
     youtube: { handle: string; followers: string; url: string } | null
   }
   socialPhotos: string[]
+  galleryTitle: { tr: string; en: string }
+  youtubeShorts: Array<{ url: string; title: string }>
   announcement: {
     tr: string
     en: string
@@ -76,6 +78,7 @@ export interface SiteContent {
     faq:      { titleTR: string; titleEN: string; descTR: string; descEN: string }
     contact:  { titleTR: string; titleEN: string; descTR: string; descEN: string }
     apply:    { titleTR: string; titleEN: string; descTR: string; descEN: string }
+    galeri:   { titleTR: string; titleEN: string; descTR: string; descEN: string }
   }
 }
 
@@ -157,6 +160,8 @@ const defaultContent: SiteContent = {
     youtube: null
   },
   socialPhotos: [],
+  galleryTitle: { tr: 'SOSYAL MEDYA GALERİSİ', en: 'SOCIAL MEDIA GALLERY' },
+  youtubeShorts: [],
   announcement: {
     tr: '🔥 Sınırlı kontenjan! Hemen başvur ve ilk adımı at.',
     en: '🔥 Limited spots available! Apply now and take your first step.',
@@ -200,6 +205,12 @@ const defaultContent: SiteContent = {
       descTR: 'Cayit Yüksel\'in online koçluk programına başvur. Kişiye özel antrenman ve beslenme için ilk adımı at.',
       descEN: 'Apply for Cayit Yüksel\'s online coaching program. Take the first step towards personalized training and nutrition.',
     },
+    galeri: {
+      titleTR: 'Galeri | Cayit Yüksel Sosyal Medya',
+      titleEN: 'Gallery | Cayit Yüksel Social Media',
+      descTR: 'Cayit Yüksel\'in sosyal medya fotoğraf galerisi. Antrenman, yaşam tarzı ve motivasyon içerikleri.',
+      descEN: 'Cayit Yüksel\'s social media photo gallery. Training, lifestyle and motivation content.',
+    },
   },
 }
 
@@ -211,6 +222,8 @@ function mergeWithDefaults(saved: Partial<SiteContent>): SiteContent {
     packages: saved.packages || defaultContent.packages,
     social: { ...defaultContent.social, ...(saved.social || {}) },
     socialPhotos: saved.socialPhotos || defaultContent.socialPhotos,
+    galleryTitle: { ...defaultContent.galleryTitle, ...(saved.galleryTitle || {}) },
+    youtubeShorts: saved.youtubeShorts || defaultContent.youtubeShorts,
     announcement: { ...defaultContent.announcement, ...(saved.announcement || {}) },
     slogan: { ...defaultContent.slogan, ...(saved.slogan || {}) },
     stats: { ...defaultContent.stats, ...(saved.stats || {}) },
@@ -222,6 +235,7 @@ function mergeWithDefaults(saved: Partial<SiteContent>): SiteContent {
       faq:      { ...defaultContent.seo.faq,      ...(saved.seo?.faq      || {}) },
       contact:  { ...defaultContent.seo.contact,  ...(saved.seo?.contact  || {}) },
       apply:    { ...defaultContent.seo.apply,    ...(saved.seo?.apply    || {}) },
+      galeri:   { ...defaultContent.seo.galeri,   ...(saved.seo?.galeri   || {}) },
     },
   }
 }

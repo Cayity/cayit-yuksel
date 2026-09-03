@@ -4,7 +4,7 @@ const BASE_URL = 'https://cayityuksel.com'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const locales = ['tr', 'en']
-  const pages = ['', '/hakkimda', '/paketler', '/basvuru', '/sss', '/iletisim']
+  const pages = ['', '/hakkimda', '/paketler', '/basvuru', '/sss', '/iletisim', '/galeri']
 
   return locales.flatMap((locale) =>
     pages.map((page) => ({

@@ -8,6 +8,7 @@ import About from '@/components/sections/About'
 import Transformations from '@/components/sections/Transformations'
 import Testimonials from '@/components/sections/Testimonials'
 import Social from '@/components/sections/Social'
+import ShortsCarousel from '@/components/sections/ShortsCarousel'
 import ApplyCTA from '@/components/sections/ApplyCTA'
 import Footer from '@/components/sections/Footer'
 import FAQ from '@/components/sections/FAQ'
@@ -85,11 +86,12 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       <Navbar locale={locale} messages={messages} content={content} />
       <Hero locale={locale} messages={messages} content={content} />
       <Stats locale={locale} messages={messages} content={content} />
-      <Packages locale={locale} messages={messages} />
+      <Packages locale={locale} messages={messages} content={content} />
       <About locale={locale} messages={messages} content={content} />
       <Transformations locale={locale} messages={messages} content={content} />
       <Testimonials locale={locale} messages={messages} content={content} />
       <Social locale={locale} messages={messages} content={content} />
+      <ShortsCarousel shorts={content.youtubeShorts || []} />
       <ApplyCTA locale={locale} messages={messages} />
       <Footer locale={locale} messages={messages} content={content} />
     </main>
