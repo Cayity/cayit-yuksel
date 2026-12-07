@@ -65,7 +65,7 @@ export default async function PaketlerPage({ params }: { params: Promise<{ local
             {t.tag as string}
           </p>
           <h1 style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)', fontWeight: 900, textTransform: 'uppercase', lineHeight: 1.05, color: 'white', marginBottom: '0.5rem' }}>
-            {locale === 'tr' ? 'SANA ÖZEL KOÇLUK SİSTEMİ' : 'PERSONALIZED COACHING SYSTEM'}
+            {locale === 'tr' ? 'ONLİNE KOÇLUK PAKETLERİ VE FİYATLARI' : 'ONLINE COACHING PACKAGES & PRICES'}
           </h1>
           <p style={{ color: '#9ca3af', fontSize: '1.1rem', maxWidth: '600px', margin: '0 auto' }}>
             {t.subtitle as string}

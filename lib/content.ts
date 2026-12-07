@@ -170,10 +170,10 @@ const defaultContent: SiteContent = {
   gaId: '',
   seo: {
     home: {
-      titleTR: 'Cayit Yüksel | Online Vücut Geliştirme ve Fitness Koçu',
-      titleEN: 'Cayit Yüksel | Online Bodybuilding & Fitness Coach',
-      descTR: 'Türkiye\'nin online vücut geliştirme koçu. 10 yıllık deneyimle kişiye özel antrenman ve beslenme programı. Dünyanın her yerinden online koçluk.',
-      descEN: 'Online bodybuilding coach from Turkey. Personalized training & nutrition programs with 10 years of experience. Online coaching worldwide.',
+      titleTR: 'Online Fitness Koçu ve Kişiye Özel Antrenman Programı | Cayit Yüksel',
+      titleEN: 'Online Fitness Coach & Personalized Training Program | Cayit Yüksel',
+      descTR: 'Uzaktan fitness eğitimi ve online koçluk: 10 yıllık deneyimle kişiye özel antrenman ve beslenme programı. Dünyanın her yerinden Cayit Yüksel ile çalış.',
+      descEN: 'Online fitness coaching with a personalized training and nutrition program, backed by 10 years of bodybuilding experience. Train with Cayit Yüksel from anywhere.',
     },
     about: {
       titleTR: 'Hakkımda | Cayit Yüksel — Level 1 Vücut Geliştirme Antrenörü',
@@ -182,16 +182,16 @@ const defaultContent: SiteContent = {
       descEN: 'Who is Cayit Yüksel? 10 years of bodybuilding & fitness experience, certifications and online coaching system.',
     },
     packages: {
-      titleTR: 'Koçluk Paketleri | Online Antrenman ve Beslenme Programı',
-      titleEN: 'Coaching Packages | Online Training & Nutrition Program',
-      descTR: 'Starter, Pro ve Elite online koçluk paketleri. Kişiye özel antrenman programı ve beslenme planı ile hedefine ulaş.',
-      descEN: 'Starter, Pro and Elite online coaching packages. Reach your goals with a personalized training program and nutrition plan.',
+      titleTR: 'Online Koçluk Fiyatları | Kişiye Özel Antrenman ve Beslenme Paketleri',
+      titleEN: 'Online Coaching Prices | Personalized Training & Nutrition Packages',
+      descTR: 'Online fitness koçluğu fiyatları: Starter, Pro ve Elite paketler. Kişiye özel antrenman programı ve beslenme planıyla uzaktan fitness eğitimi.',
+      descEN: 'Online fitness coaching prices: Starter, Pro and Elite packages with a personalized training program and nutrition plan.',
     },
     faq: {
-      titleTR: 'Sıkça Sorulan Sorular | Online Fitness Koçluğu — Cayit Yüksel',
-      titleEN: 'FAQ | Online Fitness Coaching — Cayit Yüksel',
-      descTR: 'Online koçluk nasıl çalışır? Fiyatlar, süreç ve sonuçlar hakkında merak ettiğiniz her şey.',
-      descEN: 'How does online coaching work? Everything you want to know about prices, process and results.',
+      titleTR: 'Online Koçluk Nasıl İşler? Uzaktan Fitness Eğitimi SSS | Cayit Yüksel',
+      titleEN: 'How Does Online Coaching Work? FAQ | Cayit Yüksel',
+      descTR: 'Uzaktan fitness eğitimi işe yarar mı, online koçluk nasıl işler, online PT fiyatları neden farklı? Merak ettiğin her şey.',
+      descEN: 'Does online fitness coaching work, how does it work and why do online PT prices differ? Everything you want to know.',
     },
     contact: {
       titleTR: 'İletişim | Cayit Yüksel Online Koçluk',
