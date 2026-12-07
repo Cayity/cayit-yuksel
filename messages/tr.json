@@ -7,7 +7,8 @@
     "faq": "S.S.S.",
     "gallery": "Galeri",
     "contact": "İletişim",
-    "cta": "HEMEN BAŞLA"
+    "cta": "HEMEN BAŞLA",
+    "tools": "Araçlar"
   },
   "announcement": "🔥 Sınırlı kontenjan! Hemen başvur ve ilk adımı at.",
   "hero": {
@@ -191,5 +192,179 @@
     "cookies": "Çerez Politikası",
     "terms": "Kullanım Koşulları",
     "copyright": "© 2026 Cayit Yüksel. Tüm hakları saklıdır."
+  },
+  "tools": {
+    "tag": "CY LAB · Ücretsiz hesaplama araçları",
+    "h1": "Önce ölç.\nSonra planla.\nSonra inşa et.",
+    "sub": "Boyunu, kilonu ve yaşını bir kez gir; kalori, makro, yağ oranı, FFMI, 1RM, su ve kafein değerlerin aynı anda hesaplansın. Kaydırıcıyı oynat, sonuç anında değişir.",
+    "profile": "Profil bilgileri",
+    "toolsLabel": "Araçlar",
+    "male": "Erkek",
+    "female": "Kadın",
+    "age": "Yaş",
+    "height": "Boy",
+    "weight": "Kilo",
+    "tabs": {
+      "kcal": "Kalori & Makro",
+      "rm": "1RM & Yükleme",
+      "bf": "Yağ Oranı",
+      "ffmi": "FFMI",
+      "bmi": "VKİ & İdeal Kilo",
+      "water": "Su İhtiyacı",
+      "caf": "Kafein"
+    },
+    "kcal": {
+      "tag": "Günlük enerji",
+      "title": "Kalori & Makro",
+      "lead": "Bazal metabolizman Mifflin-St Jeor denklemiyle, günlük harcaman aktivite düzeyinle hesaplanır. Hedefini seç, makroların ona göre dağılsın.",
+      "activity": "Aktivite düzeyi",
+      "acts": [
+        "Masa başı",
+        "Haftada 1–3 gün",
+        "Haftada 3–5 gün",
+        "Haftada 6–7 gün",
+        "Günde çift antrenman"
+      ],
+      "goal": "Hedef",
+      "goals": [
+        "Yağ yak (−%20)",
+        "Koru",
+        "Kas kazan (+%10)"
+      ],
+      "bmr": "Bazal (BMR)",
+      "tdee": "Harcama (TDEE)",
+      "diff": "Günlük fark",
+      "target": "Hedef kalorin",
+      "protein": "Protein",
+      "carbs": "Karbonhidrat",
+      "fat": "Yağ",
+      "pS": "P",
+      "cS": "K",
+      "fS": "Y",
+      "notes": {
+        "cut": "Haftada yaklaşık {x} yağ kaybı hedefler. Protein yüksek tutulur ki kas korunsun.",
+        "keep": "Kilonu sabit tutar. Form korurken ya da diyet arası vermek için kullanılır.",
+        "bulk": "Haftada yaklaşık {x} artış hedefler. Fazlası kas değil, yağ olarak döner."
+      }
+    },
+    "rm": {
+      "tag": "Kuvvet",
+      "title": "1RM & Bar Yükleme",
+      "lead": "Kaldırdığın ağırlığı ve tekrar sayısını gir; tek tekrarlık maksimumun (Epley) ve çalışma yüzdelerin çıksın. Bir satıra tıkla, bar o ağırlığa göre yüklensin.",
+      "lifted": "Kaldırılan ağırlık",
+      "reps": "Tekrar",
+      "est": "Tahmini 1RM",
+      "note": "Kendi vücut ağırlığının {x} katı. 20 kg olimpik bar varsayılır; plakalar 2,5 kg'a yuvarlanır.",
+      "onBar": "Barda",
+      "perSide": "her tarafa",
+      "empty": "boş bar",
+      "rep": "tekrar"
+    },
+    "bf": {
+      "tag": "Vücut kompozisyonu",
+      "title": "Yağ Oranı",
+      "lead": "ABD Donanması (US Navy) mezura yöntemi. Bel ölçüsünü göbek hizasından, boynu gırtlağın hemen altından al. Kaliper ya da DEXA kadar hassas değildir ama takibi kolaydır.",
+      "waist": "Bel çevresi",
+      "neck": "Boyun çevresi",
+      "hip": "Kalça çevresi",
+      "fatMass": "Yağ kütlesi",
+      "leanMass": "Yağsız kütle",
+      "cats": [
+        "Esansiyel",
+        "Atlet",
+        "Fit",
+        "Ortalama",
+        "Yüksek"
+      ]
+    },
+    "ffmi": {
+      "tag": "Kas potansiyeli",
+      "title": "FFMI",
+      "lead": "Yağsız Kütle İndeksi, boyuna göre ne kadar kas taşıdığını gösterir. Vücut geliştirmede VKİ'den çok daha anlamlı bir ölçüdür; değer 1,80 m boya normalize edilir.",
+      "bf": "Yağ oranın",
+      "use": "Ölçümümü kullan ({x})",
+      "useNone": "Önce yağ oranını ölç",
+      "lean": "Yağsız kütle",
+      "raw": "Ham FFMI",
+      "norm": "Normalize FFMI",
+      "cats": [
+        "Altı",
+        "Ortalama",
+        "Antrenmanlı",
+        "İleri",
+        "Elit",
+        "Sınır üstü"
+      ],
+      "notes": [
+        "Kas kütlen ortalamanın altında. İyi haber: en hızlı gelişim bu aşamada olur.",
+        "Spor yapmayan ya da yeni başlayan biri için tipik değer. Önünde çok yol var.",
+        "Düzenli çalıştığın belli oluyor. Buradan sonrası programlama ve beslenme disiplini ister.",
+        "Yıllarını vermiş bir sporcu seviyesi. Kazanımlar yavaşlar, detaylar öne çıkar.",
+        "Doğal sınırın yakınındasın. Bu noktada her gram kas için sabır gerekir.",
+        "Doğal genetik sınır kabul edilen değerin üstü. Yağ oranı girişini kontrol et."
+      ]
+    },
+    "bmi": {
+      "tag": "Genel sağlık",
+      "title": "VKİ & İdeal Kilo",
+      "lead": "Vücut Kitle İndeksi boy–kilo dengesine bakar; kas ile yağı ayırt etmez. İdeal aralık, sağlıklı VKİ sınırlarının (18,5–24,9) senin boyundaki kilo karşılığıdır.",
+      "yours": "Vücut Kitle İndeksin",
+      "range": "Boyuna göre sağlıklı aralık",
+      "devine": "Devine formülü",
+      "gap": "Aralığa uzaklık",
+      "inRange": "ARALIKTA",
+      "cats": [
+        "Zayıf",
+        "Normal",
+        "Kilolu",
+        "Obez I",
+        "Obez II+"
+      ],
+      "note": "Düzenli ağırlık çalışıyorsan VKİ seni \"kilolu\" gösterebilir. Kas kütleni hesaba katan",
+      "noteLink": "FFMI aracına bak"
+    },
+    "water": {
+      "tag": "Hidrasyon",
+      "title": "Günlük Su İhtiyacı",
+      "lead": "Kilo başına 35 ml taban alınır; antrenman süresi ve sıcak hava üzerine eklenir. Terleme oranın yüksekse bu rakamın üstüne çık.",
+      "train": "Günlük antrenman",
+      "min": "dk",
+      "env": "Ortam",
+      "normal": "Normal",
+      "hot": "Sıcak / nemli",
+      "note": "İdrar rengin açık saman sarısıysa yeterince içiyorsun. Antrenmanda her 15–20 dakikada birkaç yudum al.",
+      "liter": "LİTRE",
+      "glasses": "{n} bardak (250 ml)"
+    },
+    "caf": {
+      "tag": "Uyarıcılar",
+      "title": "Güvenli Kafein",
+      "lead": "Yetişkinler için günlük üst sınır kilo başına yaklaşık 5,7 mg'dır ve 400 mg'ı geçmemelidir (EFSA). Bugün içtiklerini ekle, sınıra ne kadar kaldığını gör.",
+      "drinks": [
+        "Türk kahvesi (fincan)",
+        "Filtre kahve (240 ml)",
+        "Espresso (tek)",
+        "Demli çay (bardak)",
+        "Kola (330 ml)",
+        "Enerji içeceği (250 ml)",
+        "Pre-workout (1 ölçek)"
+      ],
+      "total": "Bugünkü toplam",
+      "over": "Sınırı {x} aştın. Bugünlük burada dur; çarpıntı, uykusuzluk ve titreme riski artar.",
+      "near": "Sınıra yaklaştın, {x} payın kaldı.",
+      "ok": "Güvenli aralıktasın, {x} payın var.",
+      "empty": "Listeden bugün içtiklerini ekle.",
+      "pre": "Antrenman öncesi tek doz",
+      "cutoff": "6 SAAT",
+      "cutoffLbl": "Yatmadan önce kes"
+    },
+    "cta": {
+      "title": "Bu rakamlar başlangıç noktası.",
+      "text": "Hesap makinesi seni tanımaz. Antrenman geçmişine, programına ve hedefine göre kişiye özel planı birlikte kuralım.",
+      "form": "Başvuru Formu",
+      "wa": "Sonuçlarımı WhatsApp'tan gönder",
+      "waMsg": "Merhaba, sitedeki araçlarla hesapladım: {h} cm, {w} kg, {age} yaş. Hedef kalori {kcal} kcal ({p} g protein), yağ oranı {bf}, FFMI {ffmi}, 1RM {rm} kg. Online koçluk hakkında bilgi almak istiyorum."
+    },
+    "disclaimer": "Bu araçlar genel bilgilendirme amaçlıdır; tıbbi tanı ya da tedavi yerine geçmez. Kronik bir rahatsızlığın, hamilelik durumun ya da ilaç kullanımın varsa beslenme ve takviye kararlarını hekiminle birlikte ver."
   }
 }

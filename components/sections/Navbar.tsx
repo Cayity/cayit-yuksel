@@ -66,6 +66,7 @@ export default function Navbar({ locale, messages, content }: Props) {
     { label: t.gallery,  href: `/${locale}/galeri` },
     { label: t.about,    href: `/${locale}/hakkimda` },
     { label: t.packages, href: `/${locale}/paketler` },
+    { label: t.tools,    href: `/${locale}/araclar` },
     { label: t.apply,    href: `/${locale}/basvuru` },
     { label: t.faq,      href: `/${locale}/sss` },
     { label: t.contact,  href: `/${locale}/iletisim` },
@@ -103,7 +104,7 @@ export default function Navbar({ locale, messages, content }: Props) {
           </Link>
 
           {/* Desktop links — lg ve üzeri */}
-          <div style={{ alignItems: 'center', gap: '32px' }} className="navbar-links">
+          <div style={{ alignItems: 'center' }} className="navbar-links">
             {links.map((link) => (
               <StaggerLink key={link.label} href={link.href} label={link.label} />
             ))}
@@ -223,12 +224,16 @@ export default function Navbar({ locale, messages, content }: Props) {
         @media (min-width: 380px) {
           .navbar-logo-text { font-size: 36px !important; }
         }
-        @media (min-width: 1024px) {
-          .navbar-links     { display: flex; }
+        /* 8 link 1280px altında sığmıyor — o genişliğe kadar hamburger */
+        @media (min-width: 1280px) {
+          .navbar-links     { display: flex; gap: 18px; }
           .navbar-cta       { display: inline-flex !important; }
           .navbar-hamburger { display: none; }
           .navbar-overlay   { display: none !important; }
           .navbar-nav { padding: 0 32px !important; }
+        }
+        @media (min-width: 1440px) {
+          .navbar-links { gap: 32px; }
         }
       `}</style>
     </>
