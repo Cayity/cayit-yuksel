@@ -216,7 +216,7 @@ export default function BasvuruPage({ params }: { params: Promise<{ locale: stri
       {/* Page header — Paketler gibi */}
       <section className="page-hero" style={{ position: 'relative', minHeight: '40vh', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', paddingTop: '120px' }}>
         <div style={{ position: 'absolute', inset: 0 }}>
-          <Image src="/images/about.jpg" alt="Başvuru" fill style={{ objectFit: 'cover', objectPosition: 'top' }} sizes="100vw" className="grayscale" />
+          <Image src="/images/about.jpg" alt={locale === 'tr' ? 'Başvuru' : 'Apply'} fill style={{ objectFit: 'cover', objectPosition: 'top' }} sizes="100vw" className="grayscale" />
           <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to bottom, rgba(10,10,10,0.7) 0%, rgba(10,10,10,0.85) 60%, #161616 100%)' }} />
           <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to right, rgba(10,10,10,0.5) 0%, transparent 50%, rgba(10,10,10,0.5) 100%)' }} />
         </div>

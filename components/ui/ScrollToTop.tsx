@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react'
 
-export default function ScrollToTop() {
+export default function ScrollToTop({ locale = 'tr' }: { locale?: string }) {
   const [visible, setVisible] = useState(false)
 
   useEffect(() => {
@@ -17,7 +17,7 @@ export default function ScrollToTop() {
     <>
       <button
         onClick={scrollUp}
-        aria-label="Yukarı çık"
+        aria-label={locale === 'tr' ? 'Yukarı çık' : 'Back to top'}
         className="scroll-to-top"
         style={{
           position: 'fixed',

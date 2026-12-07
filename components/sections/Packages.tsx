@@ -2,6 +2,7 @@
 
 import { Check } from 'lucide-react'
 import { SiteContent } from '@/lib/content'
+import { eurAmount, localizeLabel } from '@/lib/localize'
 
 interface Props {
   locale: string
@@ -31,18 +32,24 @@ export default function Packages({ locale, messages, content }: Props) {
   }>
   const currency = t.currency as string
 
-  // content.packages'tan fiyat/süre/açıklama/tag/whatsapp_msg al, yoksa messages'a düş
+  // Fiyat/süre admin içeriğinden; TR'de metinler de oradan, EN'de messages/en.json'dan
+  const isTR = locale === 'tr'
   const contentMap = Object.fromEntries(content.packages.map(p => [p.id, p]))
   const items = msgItems.map(pkg => {
     const c = contentMap[pkg.id]
-    return c ? {
+    if (!c) return pkg
+    return isTR ? {
       ...pkg,
-      price: locale === 'tr' ? c.price : c.priceEur,
+      price: c.price,
       duration: c.duration || pkg.duration,
       description: c.description || pkg.description,
       tag: c.tag || pkg.tag,
       whatsapp_msg: c.whatsapp_msg || pkg.whatsapp_msg,
-    } : pkg
+    } : {
+      ...pkg,
+      price: eurAmount(c.priceEur, pkg.price),
+      duration: localizeLabel(c.duration, locale) || pkg.duration,
+    }
   })
 
   const colorMap: Record<string, string> = {
@@ -110,8 +117,9 @@ export default function Packages({ locale, messages, content }: Props) {
                     <span style={{ color: '#9ca3af', fontSize: '0.85rem', fontWeight: 600 }}>{pkg.duration}</span>
                   </div>
                   <div style={{ marginTop: '1rem' }}>
+                    {!isTR && <span style={{ fontSize: '1.8rem', fontWeight: 800, color: '#d1d5db', marginRight: '4px' }}>{currency}</span>}
                     <span style={{ fontSize: '3.2rem', fontWeight: 900, color: 'white', lineHeight: 1 }}>{pkg.price}</span>
-                    <span style={{ fontSize: '1.4rem', fontWeight: 700, color: '#d1d5db', marginLeft: '4px' }}>{currency}</span>
+                    {isTR && <span style={{ fontSize: '1.4rem', fontWeight: 700, color: '#d1d5db', marginLeft: '4px' }}>{currency}</span>}
                   </div>
                   <p style={{ color: '#9ca3af', fontSize: '0.85rem', marginTop: '0.75rem', lineHeight: 1.5 }}>{pkg.description}</p>
                 </div>

@@ -5,10 +5,11 @@ import { useState, useEffect, useCallback } from 'react'
 import { X, ChevronLeft, ChevronRight } from 'lucide-react'
 
 interface Props {
+  locale?: string
   photos: string[]
 }
 
-export default function GalleryClient({ photos }: Props) {
+export default function GalleryClient({ photos, locale = 'tr' }: Props) {
   const [lightbox, setLightbox] = useState<number | null>(null)
 
   const close = () => setLightbox(null)
@@ -37,7 +38,7 @@ export default function GalleryClient({ photos }: Props) {
   if (photos.length === 0) {
     return (
       <p style={{ color: '#6b7280', textAlign: 'center', padding: '80px 0', fontSize: '1rem' }}>
-        Henüz fotoğraf eklenmemiş.
+        {locale === 'tr' ? 'Henüz fotoğraf eklenmemiş.' : 'No photos yet.'}
       </p>
     )
   }
@@ -62,7 +63,7 @@ export default function GalleryClient({ photos }: Props) {
           >
             <Image
               src={photo}
-              alt={`Fotoğraf ${i + 1}`}
+              alt={`${locale === 'tr' ? 'Fotoğraf' : 'Photo'} ${i + 1}`}
               fill
               style={{ objectFit: 'cover', transition: 'transform 0.4s' }}
               sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
@@ -133,7 +134,7 @@ export default function GalleryClient({ photos }: Props) {
           >
             <Image
               src={photos[lightbox]}
-              alt={`Fotoğraf ${lightbox + 1}`}
+              alt={`${locale === 'tr' ? 'Fotoğraf' : 'Photo'} ${lightbox + 1}`}
               fill
               style={{ objectFit: 'contain' }}
               sizes="90vw"

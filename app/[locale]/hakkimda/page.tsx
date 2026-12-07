@@ -42,6 +42,7 @@ export default async function HakkimdaPage({ params }: { params: Promise<{ local
   const messages = (await import(`@/messages/${locale}.json`)).default
   const content = await getContent()
   const t = messages.about as Record<string, unknown>
+  const isTR = locale === 'tr'
   const areas = t.areas as string[]
 
   return (
@@ -80,7 +81,10 @@ export default async function HakkimdaPage({ params }: { params: Promise<{ local
                 {locale === 'tr' ? 'Benim Hikayem' : 'My Story'}
               </h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem', color: '#d1d5db', lineHeight: 1.8, fontSize: '1rem' }}>
-                {[content.about.bio1, content.about.bio2, content.about.bio3, content.about.bio4, content.about.bio5].filter(Boolean).map((bio, i) => (
+                {(isTR
+                  ? [content.about.bio1, content.about.bio2, content.about.bio3, content.about.bio4, content.about.bio5]
+                  : [t.bio1, t.bio2, t.bio3, t.bio4, t.bio5] as string[]
+                ).filter(Boolean).map((bio, i) => (
                   <p key={i}>{bio}</p>
                 ))}
               </div>
@@ -120,7 +124,7 @@ export default async function HakkimdaPage({ params }: { params: Promise<{ local
                 {locale === 'tr' ? 'Sertifikalar' : 'Certifications'}
               </h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-                {content.about.certifications.map((cert, i) => (
+                {(isTR ? content.about.certifications : (t.certifications as string[])).map((cert, i) => (
                   <div key={i} style={{ padding: '0.875rem 1.25rem', background: '#111', border: '1px solid rgba(255,255,255,0.06)', color: '#d1d5db', fontSize: '0.9rem', borderRadius: '4px' }}>
                     {cert}
                   </div>

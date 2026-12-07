@@ -41,7 +41,7 @@ export default async function GalleryPage({
 
       <div style={{ paddingTop: '120px', paddingBottom: '80px', maxWidth: '1280px', margin: '0 auto', padding: '120px 24px 80px' }}>
         <p style={{ color: '#dc2626', fontWeight: 800, fontSize: '0.75rem', letterSpacing: '0.15em', textTransform: 'uppercase', marginBottom: '12px' }}>
-          /// GALERİ
+          {locale === 'tr' ? '/// GALERİ' : '/// GALLERY'}
         </p>
         <h1 style={{
           fontSize: 'clamp(2rem, 5vw, 3.5rem)',
@@ -53,7 +53,7 @@ export default async function GalleryPage({
             : (content.galleryTitle?.en || 'SOCIAL MEDIA GALLERY')}
         </h1>
 
-        <GalleryClient photos={content.socialPhotos || []} />
+        <GalleryClient photos={content.socialPhotos || []} locale={locale} />
       </div>
 
       <Footer locale={locale} messages={messages} content={content} />

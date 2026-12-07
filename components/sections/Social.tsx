@@ -134,7 +134,7 @@ export default function Social({ locale, messages, content }: Props) {
                   >
                     <Image
                       src={photo}
-                      alt={`Sosyal medya fotoğrafı ${i + 1}`}
+                      alt={locale === 'tr' ? `Sosyal medya fotoğrafı ${i + 1}` : `Social media photo ${i + 1}`}
                       fill
                       style={{ objectFit: 'cover', transition: 'transform 0.4s' }}
                       sizes="200px"
@@ -167,7 +167,7 @@ export default function Social({ locale, messages, content }: Props) {
                     onMouseEnter={e => { (e.currentTarget as HTMLElement).style.borderColor = '#dc2626'; (e.currentTarget as HTMLElement).style.color = '#dc2626' }}
                     onMouseLeave={e => { (e.currentTarget as HTMLElement).style.borderColor = 'rgba(255,255,255,0.3)'; (e.currentTarget as HTMLElement).style.color = 'white' }}
                   >
-                    TÜM GALERİ
+                    {locale === 'tr' ? 'TÜM GALERİ' : 'FULL GALLERY'}
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3">
                       <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
                     </svg>

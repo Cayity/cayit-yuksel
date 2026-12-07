@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { SiteContent } from '@/lib/content'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import Image from 'next/image'
+import { localizeLabel } from '@/lib/localize'
 
 interface Props {
   locale: string
@@ -40,13 +41,13 @@ export default function Transformations({ locale, messages, content }: Props) {
             {/* Desktop: grid */}
             <div className="hidden sm:grid grid-cols-2 lg:grid-cols-3 gap-6">
               {items.map((item) => (
-                <TransformCard key={item.id} item={item} t={t} />
+                <TransformCard key={item.id} item={item} t={t} locale={locale} />
               ))}
             </div>
 
             {/* Mobil: tek kart + oklar */}
             <div className="sm:hidden">
-              <TransformCard item={items[current]} t={t} />
+              <TransformCard item={items[current]} t={t} locale={locale} />
 
               {total > 1 && (
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '12px', marginTop: '16px' }}>
@@ -74,11 +75,11 @@ export default function Transformations({ locale, messages, content }: Props) {
   )
 }
 
-function TransformCard({ item, t }: { item: { id: string; package: string; before: string; after: string }; t: Record<string, string> }) {
+function TransformCard({ item, t, locale }: { item: { id: string; package: string; before: string; after: string }; t: Record<string, string>; locale: string }) {
   return (
     <div className="card rounded-none overflow-hidden border border-white/10">
       <div className="bg-red-600/10 border-b border-red-600/30 px-4 py-3">
-        <span className="text-red-400 font-bold text-sm tracking-wide">{item.package}</span>
+        <span className="text-red-400 font-bold text-sm tracking-wide">{localizeLabel(item.package, locale)}</span>
       </div>
       <div className="grid grid-cols-2">
         <div className="relative aspect-square">
