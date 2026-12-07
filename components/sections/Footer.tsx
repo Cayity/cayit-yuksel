@@ -26,7 +26,8 @@ export default function Footer({ locale, content }: Props) {
             />
           ) : (
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-              <div style={{ width: '36px', height: '36px', background: 'linear-gradient(135deg, #dc2626 0%, #ff4444 60%, #ff6b35 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 900, color: 'white', fontSize: '18px', borderRadius: '2px', flexShrink: 0 }}>CY</div>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/logo/cy-mark.svg" alt="" width={40} height={40} style={{ width: '40px', height: '40px', flexShrink: 0, display: 'block' }} />
               <span style={{ fontFamily: 'var(--font-bebas), "Bebas Neue", sans-serif', color: 'white', fontSize: '36px', letterSpacing: '0.08em', lineHeight: 1, fontWeight: 900 }}>CAYİT YÜKSEL</span>
             </div>
           )}

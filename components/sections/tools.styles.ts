@@ -13,9 +13,11 @@ export const TOOLS_CSS = `
 .t-hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0a0a0a 42%,rgba(10,10,10,.55) 70%,rgba(10,10,10,.2)),linear-gradient(0deg,#0a0a0a,transparent 40%)}
 .t-hero::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;z-index:2;background:linear-gradient(transparent,#dc2626 30%,#dc2626 70%,transparent)}
 .t-hero .t-wrap{position:relative;z-index:2}
-.t-hero h1{font-size:clamp(3rem,9vw,7rem);line-height:.92;margin:1rem 0 1.5rem;text-transform:uppercase}
+.t-lab h1,.t-lab h2,.t-lab h3{font-weight:900}
+.t-hero h1{font-size:clamp(2.6rem,7vw,5.2rem);line-height:1;margin:1rem 0 1.5rem;text-transform:uppercase}
 .t-hero h1 span{display:block;overflow:hidden}
-.t-hero h1 i{display:block;font-style:normal;animation:t-rise .9s var(--t-ease) both}
+.t-hero h1 i{display:block;font-style:normal;padding-top:.08em;animation:t-rise .9s var(--t-ease) both}
+.t-hero h1 span:nth-child(1) i,.t-hero h1 span:nth-child(2) i{background:linear-gradient(90deg,#dc2626 0%,#ff6b35 60%,#ff4444 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .t-hero h1 span:nth-child(2) i{animation-delay:.12s;background:linear-gradient(90deg,#dc2626,#ff6b35 60%,#ff4444);-webkit-background-clip:text;background-clip:text;color:transparent}
 .t-hero h1 span:nth-child(3) i{animation-delay:.24s}
 .t-sub{max-width:520px;color:#d1d5db;line-height:1.65;font-size:1.05rem;animation:t-fade 1s .5s both}

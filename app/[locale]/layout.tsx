@@ -8,11 +8,12 @@ export default async function LocaleLayout({
   children: React.ReactNode
   params: Promise<{ locale: string }>
 }) {
+  const { locale } = await params
   return (
     <>
       {children}
-      <WhatsAppFloat />
-      <ScrollToTop />
+      <WhatsAppFloat locale={locale} />
+      <ScrollToTop locale={locale} />
     </>
   )
 }

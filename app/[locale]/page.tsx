@@ -14,6 +14,7 @@ import Footer from '@/components/sections/Footer'
 import FAQ from '@/components/sections/FAQ'
 import AnnouncementBar from '@/components/sections/AnnouncementBar'
 import { getContent } from '@/lib/content'
+import { eurAmount } from '@/lib/localize'
 
 const locales = ['tr', 'en']
 
@@ -70,9 +71,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     offers: content.packages.map((pkg) => ({
       '@type': 'Offer',
       name: locale === 'tr' ? `${pkg.name} Paketi` : `${pkg.name} Package`,
-      description: pkg.description,
-      price: pkg.price,
-      priceCurrency: 'TRY',
+      description: locale === 'tr' ? pkg.description : (messages.packages.items.find((i: { id: string }) => i.id === pkg.id)?.description || pkg.description),
+      price: locale === 'tr' ? pkg.price.replace(/\./g, '') : eurAmount(pkg.priceEur),
+      priceCurrency: locale === 'tr' ? 'TRY' : 'EUR',
     })),
   }
 
@@ -91,7 +92,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       <Transformations locale={locale} messages={messages} content={content} />
       <Testimonials locale={locale} messages={messages} content={content} />
       <Social locale={locale} messages={messages} content={content} />
-      <ShortsCarousel shorts={content.youtubeShorts || []} />
+      <ShortsCarousel shorts={content.youtubeShorts || []} locale={locale} />
       <ApplyCTA locale={locale} messages={messages} />
       <Footer locale={locale} messages={messages} content={content} />
     </main>

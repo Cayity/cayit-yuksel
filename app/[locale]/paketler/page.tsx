@@ -4,6 +4,7 @@ import Navbar from '@/components/sections/Navbar'
 import Footer from '@/components/sections/Footer'
 import AnnouncementBar from '@/components/sections/AnnouncementBar'
 import { getContent } from '@/lib/content'
+import { localizePackages } from '@/lib/localize'
 import { Check } from 'lucide-react'
 import Image from 'next/image'
 
@@ -55,7 +56,7 @@ export default async function PaketlerPage({ params }: { params: Promise<{ local
       {/* Hero */}
       <section className="page-hero" style={{ position: 'relative', minHeight: '50vh', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', paddingTop: '120px' }}>
         <div style={{ position: 'absolute', inset: 0 }}>
-          <Image src={content.aboutImage} alt="Paketler" fill style={{ objectFit: 'cover', objectPosition: 'top' }} sizes="100vw" className="grayscale" />
+          <Image src={content.aboutImage} alt={locale === 'tr' ? 'Paketler' : 'Packages'} fill style={{ objectFit: 'cover', objectPosition: 'top' }} sizes="100vw" className="grayscale" />
           <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to bottom, rgba(10,10,10,0.7) 0%, rgba(10,10,10,0.85) 60%, #0a0a0a 100%)' }} />
           <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to right, rgba(10,10,10,0.5) 0%, transparent 50%, rgba(10,10,10,0.5) 100%)' }} />
         </div>
@@ -76,7 +77,7 @@ export default async function PaketlerPage({ params }: { params: Promise<{ local
       <section className="paketler-content" style={{ padding: '0 0 100px', background: '#0a0a0a' }}>
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 2rem' }}>
           <div className="paketler-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '2rem' }}>
-            {content.packages.map((pkg) => {
+            {localizePackages(content.packages, locale, messages).map((pkg) => {
               const borderColor = pkg.color === 'red' ? '#dc2626' : pkg.color === 'gold' ? '#eab308' : '#4b5563'
               const glowColor = pkg.color === 'red' ? 'rgba(220,38,38,0.15)' : pkg.color === 'gold' ? 'rgba(234,179,8,0.12)' : 'transparent'
               const badgeColor = pkg.color === 'red' ? { background: '#dc2626', color: 'white' } : pkg.color === 'gold' ? { background: '#eab308', color: 'black' } : { background: '#374151', color: '#e5e7eb' }
@@ -111,10 +112,11 @@ export default async function PaketlerPage({ params }: { params: Promise<{ local
                     </div>
                     <div style={{ marginTop: '1rem', display: 'flex', alignItems: 'baseline', gap: '12px' }}>
                       <div>
-                        <span style={{ fontSize: '3.2rem', fontWeight: 900, color: 'white', lineHeight: 1 }}>{pkg.price}</span>
-                        <span style={{ fontSize: '1.4rem', fontWeight: 700, color: '#d1d5db', marginLeft: '4px' }}>₺</span>
+                        {pkg.symbolFirst && <span style={{ fontSize: '1.8rem', fontWeight: 800, color: '#d1d5db', marginRight: '4px' }}>{pkg.symbol}</span>}
+                        <span style={{ fontSize: '3.2rem', fontWeight: 900, color: 'white', lineHeight: 1 }}>{pkg.displayPrice}</span>
+                        {!pkg.symbolFirst && <span style={{ fontSize: '1.4rem', fontWeight: 700, color: '#d1d5db', marginLeft: '4px' }}>{pkg.symbol}</span>}
                       </div>
-                      {pkg.priceEur && (
+                      {locale === 'tr' && pkg.priceEur && (
                         <span style={{ color: '#6b7280', fontSize: '1rem', fontWeight: 600 }}>{pkg.priceEur}</span>
                       )}
                     </div>

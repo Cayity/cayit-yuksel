@@ -4,7 +4,7 @@ import { useState, useRef, useEffect } from 'react'
 import { X, Play } from 'lucide-react'
 
 interface Short { url: string; title: string }
-interface Props { shorts: Short[] }
+interface Props { shorts: Short[]; locale?: string }
 
 function getVideoId(url: string): string | null {
   const m = url.match(/shorts\/([a-zA-Z0-9_-]{11})/) || url.match(/v=([a-zA-Z0-9_-]{11})/) || url.match(/youtu\.be\/([a-zA-Z0-9_-]{11})/)
@@ -18,7 +18,7 @@ function getThumbnail(videoId: string) {
 const CARD_WIDTH = 216 // 200px kart + 16px gap
 const INTERVAL = 3000
 
-export default function ShortsCarousel({ shorts }: Props) {
+export default function ShortsCarousel({ shorts, locale = 'tr' }: Props) {
   const [lightbox, setLightbox] = useState<number | null>(null)
   const [paused, setPaused] = useState(false)
   const trackRef = useRef<HTMLDivElement>(null)
@@ -87,7 +87,7 @@ export default function ShortsCarousel({ shorts }: Props) {
             /// YOUTUBE SHORTS
           </p>
           <h2 style={{ fontSize: 'clamp(1.5rem, 3vw, 2rem)', fontWeight: 900, color: 'white', textTransform: 'uppercase', margin: 0, lineHeight: 1.1 }}>
-            SON VİDEOLAR
+            {locale === 'tr' ? 'SON VİDEOLAR' : 'LATEST VIDEOS'}
           </h2>
         </div>
       </div>

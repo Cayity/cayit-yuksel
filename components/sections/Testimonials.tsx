@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from 'react'
 import { SiteContent } from '@/lib/content'
 import { ChevronLeft, ChevronRight, Star } from 'lucide-react'
 import Image from 'next/image'
+import { localizeLabel } from '@/lib/localize'
 
 interface Props {
   locale: string
@@ -55,7 +56,7 @@ export default function Testimonials({ locale, messages, content }: Props) {
       <section style={{ padding: '80px 0', background: '#0d0d0d' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 2rem' }}>
           <div style={{ border: '2px dashed rgba(255,255,255,0.15)', borderRadius: '12px', padding: '80px', textAlign: 'center' }}>
-            <p style={{ color: '#4b5563', fontSize: '16px' }}>Henüz yorum eklenmemiş.</p>
+            <p style={{ color: '#4b5563', fontSize: '16px' }}>{t?.empty || (locale === 'tr' ? 'Henüz yorum eklenmemiş.' : 'Client reviews coming soon.')}</p>
           </div>
         </div>
       </section>
@@ -170,7 +171,7 @@ export default function Testimonials({ locale, messages, content }: Props) {
                   <div>
                     <div style={{ color: '#fff', fontWeight: 700, fontSize: '14px' }}>{item.name}</div>
                     {item.package && (
-                      <div style={{ color: '#dc2626', fontSize: '12px', fontWeight: 600, marginTop: '2px' }}>{item.package}</div>
+                      <div style={{ color: '#dc2626', fontSize: '12px', fontWeight: 600, marginTop: '2px' }}>{localizeLabel(item.package, locale)}</div>
                     )}
                   </div>
                 </div>

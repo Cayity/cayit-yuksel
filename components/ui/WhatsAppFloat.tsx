@@ -3,14 +3,14 @@
 const WHATSAPP_NUMBER = '905445715543'
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`
 
-export default function WhatsAppFloat() {
+export default function WhatsAppFloat({ locale = 'tr' }: { locale?: string }) {
   return (
     <>
       <a
         href={WHATSAPP_URL}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="WhatsApp ile iletişime geç"
+        aria-label={locale === 'tr' ? 'WhatsApp ile iletişime geç' : 'Contact on WhatsApp'}
         className="whatsapp-float"
         style={{
           position: 'fixed',

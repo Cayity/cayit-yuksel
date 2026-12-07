@@ -11,21 +11,8 @@ export default function Loading() {
     }}>
       <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '20px' }}>
         {/* CY logo */}
-        <div style={{
-          width: '48px',
-          height: '48px',
-          background: '#dc2626',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          fontWeight: 900,
-          color: 'white',
-          fontSize: '16px',
-          borderRadius: '2px',
-          animation: 'cy-pulse 1.2s ease-in-out infinite',
-        }}>
-          CY
-        </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/logo/cy-mark.svg" alt="" width={56} height={56} style={{ display: 'block', animation: 'cy-pulse 1.2s ease-in-out infinite' }} />
 
         {/* Bar animasyonu */}
         <div style={{ display: 'flex', gap: '6px', alignItems: 'center' }}>
