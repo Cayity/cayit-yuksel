@@ -7,7 +7,8 @@
     "faq": "FAQ",
     "gallery": "Gallery",
     "contact": "Contact",
-    "cta": "GET STARTED"
+    "cta": "GET STARTED",
+    "tools": "Tools"
   },
   "announcement": "🔥 Limited spots available! Apply now and take your first step.",
   "hero": {
@@ -161,5 +162,179 @@
     "cookies": "Cookie Policy",
     "terms": "Terms of Service",
     "copyright": "© 2026 Cayit Yüksel. All rights reserved."
+  },
+  "tools": {
+    "tag": "CY LAB · Free fitness calculators",
+    "h1": "Measure first.\nThen plan.\nThen build.",
+    "sub": "Enter your height, weight and age once; calories, macros, body fat, FFMI, 1RM, water and caffeine are all calculated at the same time. Move a slider and every result updates instantly.",
+    "profile": "Profile",
+    "toolsLabel": "Tools",
+    "male": "Male",
+    "female": "Female",
+    "age": "Age",
+    "height": "Height",
+    "weight": "Weight",
+    "tabs": {
+      "kcal": "Calories & Macros",
+      "rm": "1RM & Loading",
+      "bf": "Body Fat",
+      "ffmi": "FFMI",
+      "bmi": "BMI & Ideal Weight",
+      "water": "Water Intake",
+      "caf": "Caffeine"
+    },
+    "kcal": {
+      "tag": "Daily energy",
+      "title": "Calories & Macros",
+      "lead": "Your basal metabolic rate is calculated with the Mifflin-St Jeor equation and your daily expenditure with your activity level. Pick a goal and your macros follow.",
+      "activity": "Activity level",
+      "acts": [
+        "Sedentary",
+        "1–3 days a week",
+        "3–5 days a week",
+        "6–7 days a week",
+        "Twice a day"
+      ],
+      "goal": "Goal",
+      "goals": [
+        "Lose fat (−20%)",
+        "Maintain",
+        "Build muscle (+10%)"
+      ],
+      "bmr": "Basal (BMR)",
+      "tdee": "Expenditure (TDEE)",
+      "diff": "Daily difference",
+      "target": "Your target calories",
+      "protein": "Protein",
+      "carbs": "Carbs",
+      "fat": "Fat",
+      "pS": "P",
+      "cS": "C",
+      "fS": "F",
+      "notes": {
+        "cut": "Targets roughly {x} of fat loss per week. Protein stays high to protect muscle.",
+        "keep": "Keeps your weight stable. Use it to hold condition or take a diet break.",
+        "bulk": "Targets roughly {x} of gain per week. Any more comes back as fat, not muscle."
+      }
+    },
+    "rm": {
+      "tag": "Strength",
+      "title": "1RM & Bar Loading",
+      "lead": "Enter the weight you lifted and the reps; get your one-rep max (Epley) and working percentages. Click a row and the bar loads to that weight.",
+      "lifted": "Weight lifted",
+      "reps": "Reps",
+      "est": "Estimated 1RM",
+      "note": "{x} times your bodyweight. Assumes a 20 kg Olympic bar; plates round to 2.5 kg.",
+      "onBar": "On the bar",
+      "perSide": "per side",
+      "empty": "empty bar",
+      "rep": "reps"
+    },
+    "bf": {
+      "tag": "Body composition",
+      "title": "Body Fat",
+      "lead": "US Navy tape method. Measure your waist at the navel and your neck just below the larynx. Less precise than calipers or DEXA, but easy to track.",
+      "waist": "Waist",
+      "neck": "Neck",
+      "hip": "Hips",
+      "fatMass": "Fat mass",
+      "leanMass": "Lean mass",
+      "cats": [
+        "Essential",
+        "Athlete",
+        "Fit",
+        "Average",
+        "High"
+      ]
+    },
+    "ffmi": {
+      "tag": "Muscle potential",
+      "title": "FFMI",
+      "lead": "Fat-Free Mass Index shows how much muscle you carry for your height. In bodybuilding it says far more than BMI; the value is normalized to 1.80 m.",
+      "bf": "Your body fat",
+      "use": "Use my measurement ({x})",
+      "useNone": "Measure body fat first",
+      "lean": "Lean mass",
+      "raw": "Raw FFMI",
+      "norm": "Normalized FFMI",
+      "cats": [
+        "Below",
+        "Average",
+        "Trained",
+        "Advanced",
+        "Elite",
+        "Beyond"
+      ],
+      "notes": [
+        "Your muscle mass is below average. Good news: this is where progress comes fastest.",
+        "Typical for someone untrained or just starting. Plenty of room to grow.",
+        "It shows that you train consistently. From here, programming and nutrition discipline matter.",
+        "The level of an athlete with years behind them. Gains slow down, details take over.",
+        "You are close to your natural limit. Every gram of muscle takes patience now.",
+        "Above the commonly accepted natural limit. Double-check your body fat input."
+      ]
+    },
+    "bmi": {
+      "tag": "General health",
+      "title": "BMI & Ideal Weight",
+      "lead": "Body Mass Index looks at height versus weight; it cannot tell muscle from fat. The healthy range is the weight at your height that matches a BMI of 18.5–24.9.",
+      "yours": "Your Body Mass Index",
+      "range": "Healthy range for your height",
+      "devine": "Devine formula",
+      "gap": "Distance to range",
+      "inRange": "IN RANGE",
+      "cats": [
+        "Under",
+        "Normal",
+        "Over",
+        "Obese I",
+        "Obese II+"
+      ],
+      "note": "If you lift regularly, BMI may label you \"overweight\". For a measure that accounts for muscle,",
+      "noteLink": "see the FFMI tool"
+    },
+    "water": {
+      "tag": "Hydration",
+      "title": "Daily Water Intake",
+      "lead": "The baseline is 35 ml per kilo; training time and hot weather add on top. If you sweat heavily, go above this number.",
+      "train": "Daily training",
+      "min": "min",
+      "env": "Climate",
+      "normal": "Normal",
+      "hot": "Hot / humid",
+      "note": "Pale straw-coloured urine means you are drinking enough. Take a few sips every 15–20 minutes while training.",
+      "liter": "LITRES",
+      "glasses": "{n} glasses (250 ml)"
+    },
+    "caf": {
+      "tag": "Stimulants",
+      "title": "Safe Caffeine",
+      "lead": "For adults the daily upper limit is about 5.7 mg per kilo and should not exceed 400 mg (EFSA). Add what you drank today and see how much room is left.",
+      "drinks": [
+        "Turkish coffee (cup)",
+        "Filter coffee (240 ml)",
+        "Espresso (single)",
+        "Strong tea (glass)",
+        "Cola (330 ml)",
+        "Energy drink (250 ml)",
+        "Pre-workout (1 scoop)"
+      ],
+      "total": "Today's total",
+      "over": "You are {x} over the limit. Stop for today; the risk of palpitations, insomnia and jitters goes up.",
+      "near": "You are close to the limit, {x} left.",
+      "ok": "You are in the safe range, {x} left.",
+      "empty": "Add what you drank today from the list.",
+      "pre": "Single pre-workout dose",
+      "cutoff": "6 HOURS",
+      "cutoffLbl": "Stop before bed"
+    },
+    "cta": {
+      "title": "These numbers are a starting point.",
+      "text": "A calculator does not know you. Let's build a plan around your training history, schedule and goal together.",
+      "form": "Application Form",
+      "wa": "Send my results on WhatsApp",
+      "waMsg": "Hi, I used the calculators on your site: {h} cm, {w} kg, age {age}. Target {kcal} kcal ({p} g protein), body fat {bf}, FFMI {ffmi}, 1RM {rm} kg. I would like to know more about online coaching."
+    },
+    "disclaimer": "These tools are for general information only and do not replace medical diagnosis or treatment. If you have a chronic condition, are pregnant or take medication, make nutrition and supplement decisions with your doctor."
   }
 }
