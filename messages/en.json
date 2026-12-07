@@ -140,6 +140,36 @@
     "subtitle": "Follow for free content and motivation!",
     "follow": "FOLLOW"
   },
+  "faq": {
+    "tag": "/// FAQ",
+    "title": "FREQUENTLY ASKED QUESTIONS",
+    "items": [
+      {
+        "q": "Can you guarantee results?",
+        "a": "If you have no hormonal disorder and follow the plan with discipline, the results will come."
+      },
+      {
+        "q": "Will my photos be published on the site?",
+        "a": "The transformation photos on the site are shared only with the explicit permission of my clients. Without permission, no client photo is ever published."
+      },
+      {
+        "q": "How long does it take to prepare my program?",
+        "a": "When things are quiet I deliver on the same day; during busy periods it can take up to 3 days."
+      },
+      {
+        "q": "How do you build the programs?",
+        "a": "Based on the information you send me, I tailor the program to your goal, your daily life and your current condition."
+      },
+      {
+        "q": "Can I pause my program?",
+        "a": "You won't need to pause anything after purchase. Your program stays on hold until you fill in the PT form again."
+      },
+      {
+        "q": "Can I buy a program now and use it later?",
+        "a": "When you buy a program you get a form to send your personal details. You can submit that form whenever you are ready."
+      }
+    ]
+  },
   "apply": {
     "tag": "/// APPLY",
     "title": "ARE YOU READY?",
