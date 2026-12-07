@@ -43,9 +43,16 @@ export default async function SSSPage({ params }: { params: Promise<{ locale: st
   const content = await getContent()
 
   const faqMessages = messages.faq as Record<string, string>
+  const faqItems = (messages.faq as { items?: Array<{ q: string; a: string }> }).items ?? []
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqItems.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  }
 
   return (
     <main style={{ minHeight: '100vh', background: '#0a0a0a' }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <AnnouncementBar text={locale === 'tr' ? content.announcement.tr : content.announcement.en} active={content.announcement.active} locale={locale} />
       <Navbar locale={locale} messages={messages} content={content} />
 

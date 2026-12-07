@@ -12,9 +12,9 @@
   },
   "announcement": "🔥 Limited spots available! Apply now and take your first step.",
   "hero": {
-    "tag": "/// ONLINE BODYBUILDING COACHING",
+    "tag": "/// ONLINE FITNESS COACH · ONLINE PERSONAL TRAINING",
     "title": "FOCUS ON\nYOUR GOALS,\nLEAVE THE\nREST TO US",
-    "subtitle": "10 years of experience with a scientific approach. Personalized training and nutrition programs. Online coaching from anywhere in the world.",
+    "subtitle": "10 years of experience with a scientific approach. Personalized training and nutrition programs through online coaching, wherever you are in the world.",
     "cta": "APPLY NOW",
     "cta2": "VIEW PACKAGES"
   },
@@ -151,6 +151,18 @@
     "tag": "/// FAQ",
     "title": "FREQUENTLY ASKED QUESTIONS",
     "items": [
+      {
+        "q": "Does online fitness coaching really work?",
+        "a": "Yes, when the program is built for you and progress is tracked regularly. You do the training; I build the program around your goal, follow your progress with weekly check-ins and update it when needed. Even without someone next to you in the gym, you know what to do, how much to eat and why."
+      },
+      {
+        "q": "How does online coaching work?",
+        "a": "You fill in the application form and I learn your goal, training history, health and daily routine. Based on that I prepare your training and nutrition program. We stay in touch on WhatsApp throughout, with weekly reviews and form/technique feedback depending on your package."
+      },
+      {
+        "q": "Why do online PT prices differ so much?",
+        "a": "Price depends on whether the program is truly personal, how often you are tracked, how often it is updated and how much access you have to your coach. A ready-made PDF and weekly one-to-one follow-up are not the same service. You can see what each package includes, and its price, on the packages page."
+      },
       {
         "q": "Can you guarantee results?",
         "a": "If you have no hormonal disorder and follow the plan with discipline, the results will come."
@@ -372,6 +384,214 @@
       "wa": "Send my results on WhatsApp",
       "waMsg": "Hi, I used the calculators on your site: {h} cm, {w} kg, age {age}. Target {kcal} kcal ({p} g protein), body fat {bf}, FFMI {ffmi}, 1RM {rm} kg. I would like to know more about online coaching."
     },
-    "disclaimer": "These tools are for general information only and do not replace medical diagnosis or treatment. If you have a chronic condition, are pregnant or take medication, make nutrition and supplement decisions with your doctor."
+    "disclaimer": "These tools are for general information only and do not replace medical diagnosis or treatment. If you have a chronic condition, are pregnant or take medication, make nutrition and supplement decisions with your doctor.",
+    "pages": {
+      "kcal": {
+        "title": "Calorie & Macro Calculator — Daily Calorie Needs | Cayit Yüksel",
+        "desc": "Calculate your daily calorie needs and protein, carb and fat macros. Free calorie calculator for fat loss, maintenance or muscle gain.",
+        "h1": "Calorie & Macro\nCalculator",
+        "sections": [
+          {
+            "h": "How are daily calorie needs calculated?",
+            "p": "Your basal metabolic rate (BMR), the energy your body burns at rest, is calculated with the Mifflin-St Jeor equation. Multiplying it by your activity factor gives your total daily energy expenditure (TDEE). Eat that much to maintain, about 20% less to lose fat, or about 10% more to build muscle."
+          },
+          {
+            "h": "Why do macros matter?",
+            "p": "The same calories from different macros give different results. For anyone who lifts, protein is the base for keeping and building muscle. The calculator sets 2–2.2 g of protein and 0.8–1 g of fat per kilo and gives the remaining calories to carbs, the fuel for your training."
+          },
+          {
+            "h": "How should you use the result?",
+            "p": "The number is a starting point. Track your weight and measurements for two to three weeks; if you change faster or slower than expected, adjust by 100–200 kcal. Metabolism, sleep, stress and daily movement differ from person to person."
+          }
+        ],
+        "faq": [
+          {
+            "q": "How many calories should I eat to lose weight?",
+            "a": "A deficit of 15–25% below your daily expenditure is usually sustainable. Larger deficits increase muscle loss and fatigue."
+          },
+          {
+            "q": "Are macros or calories more important?",
+            "a": "Total calories decide weight change; protein and training largely decide whether that weight is muscle or fat. Tracking both gives the best results."
+          }
+        ]
+      },
+      "rm": {
+        "title": "1RM Calculator — One-Rep Max & Bar Loading | Cayit Yüksel",
+        "desc": "Calculate your one-rep max for bench press, squat and deadlift. Percentage chart and a bar loading tool that shows which plates to use.",
+        "h1": "1RM\nCalculator",
+        "sections": [
+          {
+            "h": "What is 1RM?",
+            "p": "Your 1RM (one-rep max) is the heaviest weight you can lift once with good technique. Testing a true max is tiring and risky, so estimating it from a set of a few reps is safer."
+          },
+          {
+            "h": "How is 1RM calculated?",
+            "p": "The tool uses the Epley formula: 1RM = weight × (1 + reps / 30). The estimate is most accurate between 1 and 10 reps; the error grows with higher reps."
+          },
+          {
+            "h": "What is the percentage chart for?",
+            "p": "Programs often prescribe weight as a percentage of 1RM: 85–95% for strength, 65–80% for muscle growth. Click a row and the tool shows which plates to load on each side of the bar."
+          }
+        ],
+        "faq": [
+          {
+            "q": "How do I calculate my bench press 1RM?",
+            "a": "After warming up, do a set of 3–6 reps and enter the weight and reps. For example, 80 kg × 5 reps is about a 93 kg 1RM."
+          },
+          {
+            "q": "How often should I test my 1RM?",
+            "a": "Rather than maxing out, estimating from heavy sets every 4–8 weeks is safer and good enough."
+          }
+        ]
+      },
+      "bf": {
+        "title": "Body Fat Calculator — US Navy Tape Method | Cayit Yüksel",
+        "desc": "Calculate your body fat percentage from waist, neck and hip measurements with the US Navy formula. Body fat chart for men and women.",
+        "h1": "Body Fat\nCalculator",
+        "sections": [
+          {
+            "h": "How do you measure body fat with a tape?",
+            "p": "Measure your waist at the navel and your neck just below the larynx; women also need the widest point of the hips. Keep the tape snug but not tight, parallel to the floor, and measure in the morning before eating."
+          },
+          {
+            "h": "How accurate is the US Navy formula?",
+            "p": "It estimates from circumferences and usually has an error of a few percentage points. It is less precise than DEXA or calipers, but very useful for tracking change when repeated under the same conditions."
+          },
+          {
+            "h": "Body fat chart",
+            "p": "For men, 6–14% is athletic, 14–18% fit and 18–25% average. For women the ranges are higher: 14–21% athletic, 21–25% fit, 25–32% average."
+          }
+        ],
+        "faq": [
+          {
+            "q": "What is a healthy body fat for men?",
+            "a": "Around 10–20% is a good range for health. Visible muscle definition usually starts below about 12%."
+          },
+          {
+            "q": "What is a healthy body fat for women?",
+            "a": "Around 18–28% is a good range for health. Staying below 14% for long periods is not recommended for hormonal health."
+          }
+        ]
+      },
+      "ffmi": {
+        "title": "FFMI Calculator — What Is FFMI and What Is a Good Score? | Cayit Yüksel",
+        "desc": "Calculate your fat-free mass index (FFMI) and see how much muscle you carry for your height. What is FFMI, what is good, where is the natural limit?",
+        "h1": "FFMI\nCalculator",
+        "sections": [
+          {
+            "h": "What is FFMI?",
+            "p": "FFMI (Fat-Free Mass Index) is your lean mass divided by your height squared. BMI cannot tell muscle from fat, while FFMI looks directly at how much muscle you carry, which makes it far more meaningful for lifters."
+          },
+          {
+            "h": "How is FFMI calculated?",
+            "p": "Lean mass = weight × (1 − body fat), FFMI = lean mass / height². To compare people of different heights it is normalized to 1.80 m: normalized FFMI = FFMI + 6.1 × (1.8 − height)."
+          },
+          {
+            "h": "What is a good FFMI?",
+            "p": "For men, 18–20 is average, 20–22 trained and 22–24 advanced. Around 25 is often cited as an upper limit for natural athletes. Values for women are roughly 4 points lower."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Is an FFMI of 25 the natural limit?",
+            "a": "In a study published in 1995, the vast majority of natural athletes stayed below 25. It is not a strict rule, but it is a realistic reference."
+          },
+          {
+            "q": "Where do I get my body fat for FFMI?",
+            "a": "Use the body fat tool to estimate it from tape measurements, then transfer the result to FFMI with one click."
+          }
+        ]
+      },
+      "bmi": {
+        "title": "BMI Calculator — Body Mass Index & Ideal Weight | Cayit Yüksel",
+        "desc": "Calculate your body mass index (BMI) from height and weight, and find the healthy weight range and ideal weight for your height.",
+        "h1": "BMI & Ideal Weight\nCalculator",
+        "sections": [
+          {
+            "h": "How is BMI calculated?",
+            "p": "BMI = weight / height² (metres). By the World Health Organization classification, below 18.5 is underweight, 18.5–24.9 normal, 25–29.9 overweight and 30 or above obese."
+          },
+          {
+            "h": "How do you find your ideal weight?",
+            "p": "The tool shows two answers: the weight range matching a BMI of 18.5–24.9 at your height, and the Devine formula often used in clinics."
+          },
+          {
+            "h": "Is BMI misleading for athletes?",
+            "p": "Yes. BMI cannot tell muscle from fat, so someone with a lot of muscle can look \"overweight\". If you lift, FFMI and body fat tell you much more."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Is a BMI over 25 bad?",
+            "a": "Not on its own. It should be read together with waist size, body fat and muscle mass."
+          },
+          {
+            "q": "How much should I weigh for my height?",
+            "a": "The healthy range depends on height; for 1.80 m it is about 60–81 kg. Enter your own height to see yours."
+          }
+        ]
+      },
+      "water": {
+        "title": "Daily Water Intake Calculator — For Active People | Cayit Yüksel",
+        "desc": "Calculate your daily water needs from your weight, training time and climate. How many litres of water should you drink when you train?",
+        "h1": "Water Intake\nCalculator",
+        "sections": [
+          {
+            "h": "How many litres of water should I drink a day?",
+            "p": "The tool uses 35 ml per kilo as a baseline, adds about 0.6 litres per hour of training and another 0.5 litres in hot, humid weather. For someone weighing 80 kg who trains one hour a day, that is about 3.4 litres."
+          },
+          {
+            "h": "Why does water matter for training?",
+            "p": "Losing fluid equal to just 2% of body weight can noticeably reduce strength and endurance. Enough water also supports recovery and digestion."
+          },
+          {
+            "h": "How do I know if I drink enough?",
+            "p": "The simplest sign is urine colour: pale straw means enough, dark yellow means too little. Weighing yourself before and after training shows how much you lose through sweat."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Does water from food count?",
+            "a": "Yes; vegetables, fruit and soups add to your intake. The calculated number is an approximate target for drinks."
+          },
+          {
+            "q": "Can drinking too much water be harmful?",
+            "a": "Drinking very large amounts in a short time can lower blood sodium. Spreading your water through the day is best."
+          }
+        ]
+      },
+      "caf": {
+        "title": "Safe Daily Caffeine Calculator | Cayit Yüksel",
+        "desc": "Calculate your safe daily caffeine limit by body weight. Track how much caffeine you had today from coffee, tea, energy drinks and pre-workout.",
+        "h1": "Safe Caffeine\nCalculator",
+        "sections": [
+          {
+            "h": "How much caffeine is safe per day?",
+            "p": "The European Food Safety Authority (EFSA) considers up to 400 mg of caffeine a day safe for healthy adults. The tool also calculates a limit by body weight and shows the lower of the two."
+          },
+          {
+            "h": "Caffeine before training",
+            "p": "About 3 mg of caffeine per kilo, 30–60 minutes before training, can improve performance. Remember that one scoop of pre-workout may contain 200 mg or more."
+          },
+          {
+            "h": "Sleep and caffeine",
+            "p": "Caffeine works for hours; stopping at least 6 hours before bed protects sleep quality. Poor sleep directly affects recovery and muscle growth."
+          }
+        ],
+        "faq": [
+          {
+            "q": "How much caffeine is in a cup of Turkish coffee?",
+            "a": "It depends on preparation, but roughly 50–70 mg."
+          },
+          {
+            "q": "Is caffeine safe during pregnancy?",
+            "a": "EFSA advises staying under 200 mg a day during pregnancy and breastfeeding. Talk to your doctor during this time."
+          }
+        ]
+      }
+    },
+    "allTools": "All tools",
+    "articleTag": "Guide",
+    "faqTitle": "Common questions"
   }
 }

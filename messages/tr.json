@@ -12,9 +12,9 @@
   },
   "announcement": "🔥 Sınırlı kontenjan! Hemen başvur ve ilk adımı at.",
   "hero": {
-    "tag": "/// ONLİNE BODYBUILDING KOÇLUĞU",
+    "tag": "/// ONLİNE FİTNESS KOÇU · UZAKTAN FİTNESS EĞİTİMİ",
     "title": "HEDEFLERİNE\nODAKLAN,\nGERİSİNİ\nHALLEDELİM",
-    "subtitle": "10 yıllık deneyim ve bilimsel yaklaşımla sana özel antrenman ve beslenme programları. Dünyanın her yerinden online koçluk.",
+    "subtitle": "10 yıllık deneyim ve bilimsel yaklaşımla kişiye özel antrenman ve beslenme programları. Uzaktan fitness eğitimiyle dünyanın her yerinden online koçluk.",
     "cta": "HEMEN BAŞVUR",
     "cta2": "PAKETLERİ İNCELE"
   },
@@ -144,6 +144,18 @@
     "tag": "/// MERAK EDİLENLER",
     "title": "SIKÇA SORULAN SORULAR",
     "items": [
+      {
+        "q": "Uzaktan fitness eğitimi işe yarar mı?",
+        "a": "Evet, program sana özel hazırlandığında ve düzenli takip edildiğinde işe yarar. Antrenmanı sen yaparsın; ben programı hedefine göre kurar, haftalık check-in'lerle ilerlemeni izler ve gerektiğinde programı güncellerim. Salonda yanında biri olmasa da ne yapacağını, ne kadar yiyeceğini ve neden yaptığını bilirsin."
+      },
+      {
+        "q": "Online koçluk nasıl işler?",
+        "a": "Başvuru formunu doldurursun; hedefini, antrenman geçmişini, sağlık durumunu ve günlük düzenini öğrenirim. Buna göre antrenman ve beslenme programını hazırlarım. Süre boyunca WhatsApp üzerinden iletişimde kalır, paketine göre haftalık değerlendirme ve form/teknik analizi yaparız."
+      },
+      {
+        "q": "Online PT fiyatları neden birbirinden farklı?",
+        "a": "Fiyatı belirleyen; programın gerçekten kişiye özel olup olmadığı, takip sıklığı, program güncellemeleri ve koçla ne kadar iletişim kurabildiğindir. Hazır bir PDF ile haftalık birebir takip aynı hizmet değildir. Paketler sayfasında her paketin içeriğini ve fiyatını görebilirsin."
+      },
       {
         "q": "Gelişim garantisi verebiliyor musunuz?",
         "a": "Herhangi bir hormonal bozukluğunuz yoksa yazılan plana disiplinli şekilde uyulduğu taktirde sonuç gelecektir."
@@ -365,6 +377,214 @@
       "wa": "Sonuçlarımı WhatsApp'tan gönder",
       "waMsg": "Merhaba, sitedeki araçlarla hesapladım: {h} cm, {w} kg, {age} yaş. Hedef kalori {kcal} kcal ({p} g protein), yağ oranı {bf}, FFMI {ffmi}, 1RM {rm} kg. Online koçluk hakkında bilgi almak istiyorum."
     },
-    "disclaimer": "Bu araçlar genel bilgilendirme amaçlıdır; tıbbi tanı ya da tedavi yerine geçmez. Kronik bir rahatsızlığın, hamilelik durumun ya da ilaç kullanımın varsa beslenme ve takviye kararlarını hekiminle birlikte ver."
+    "disclaimer": "Bu araçlar genel bilgilendirme amaçlıdır; tıbbi tanı ya da tedavi yerine geçmez. Kronik bir rahatsızlığın, hamilelik durumun ya da ilaç kullanımın varsa beslenme ve takviye kararlarını hekiminle birlikte ver.",
+    "pages": {
+      "kcal": {
+        "title": "Kalori ve Makro Hesaplama — Günlük Kalori İhtiyacı | Cayit Yüksel",
+        "desc": "Günlük kalori ihtiyacını ve protein, karbonhidrat, yağ makrolarını hesapla. Yağ yakma, koruma ve kas kazanımı hedefine göre ücretsiz kalori hesaplayıcı.",
+        "h1": "Kalori ve Makro\nHesaplama",
+        "sections": [
+          {
+            "h": "Günlük kalori ihtiyacı nasıl hesaplanır?",
+            "p": "Önce bazal metabolizma hızın (BMR) Mifflin-St Jeor denklemiyle bulunur; bu, vücudunun dinlenirken harcadığı enerjidir. Bu değer aktivite katsayısıyla çarpılınca günlük toplam enerji harcaman (TDEE) çıkar. Kilonu korumak için bu kadar, yağ yakmak için yaklaşık %20 daha az, kas kazanmak için yaklaşık %10 daha fazla kalori alman gerekir."
+          },
+          {
+            "h": "Makrolar neden önemli?",
+            "p": "Aynı kaloriyi farklı makrolarla almak farklı sonuç verir. Ağırlık çalışan biri için protein, kası korumanın ve yapmanın temelidir. Hesaplayıcı kilo başına 2–2,2 g protein ve 0,8–1 g yağ ayırır, kalan kaloriyi karbonhidrata verir; karbonhidrat da antrenman performansının yakıtıdır."
+          },
+          {
+            "h": "Sonucu nasıl kullanmalısın?",
+            "p": "Hesaplanan rakam bir başlangıç noktasıdır. İki üç hafta boyunca tartı ve ölçülerini takip et; kilon beklenenden hızlı ya da yavaş değişiyorsa kaloriyi 100–200 kcal ayarla. Metabolizma, uyku, stres ve gün içi hareket herkeste farklıdır."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Kilo vermek için kaç kalori almalıyım?",
+            "a": "Genellikle günlük harcamanın %15–25 altı sürdürülebilir bir açıktır. Daha büyük açıklar kas kaybını ve yorgunluğu artırır."
+          },
+          {
+            "q": "Makro mu, kalori mi daha önemli?",
+            "a": "Kilo değişimini toplam kalori belirler; kaybedilen ya da kazanılan kilonun kas mı yağ mı olacağını ise büyük ölçüde protein ve antrenman belirler. İkisini birlikte takip etmek en iyi sonucu verir."
+          }
+        ]
+      },
+      "rm": {
+        "title": "1RM Hesaplama — Tek Tekrar Maksimum ve Bar Yükleme | Cayit Yüksel",
+        "desc": "Bench press, squat ve deadlift için 1RM (tek tekrar maksimum) hesapla. Yüzde tablosu ve hangi plakaları takacağını gösteren bar yükleme aracı.",
+        "h1": "1RM\nHesaplama",
+        "sections": [
+          {
+            "h": "1RM nedir?",
+            "p": "1RM (one-rep max), bir hareketi doğru teknikle tek tekrar kaldırabileceğin en yüksek ağırlıktır. Gerçek 1RM denemesi yorucu ve risklidir; bu yüzden birkaç tekrarlık bir setten tahmin etmek daha güvenlidir."
+          },
+          {
+            "h": "1RM nasıl hesaplanır?",
+            "p": "Araç Epley formülünü kullanır: 1RM = ağırlık × (1 + tekrar / 30). Tahmin 1–10 tekrar aralığında en isabetlidir; tekrar sayısı arttıkça sapma büyür."
+          },
+          {
+            "h": "Yüzde tablosu ne işe yarar?",
+            "p": "Programlar ağırlığı çoğu zaman 1RM yüzdesiyle verir: kuvvet için %85–95, kas gelişimi için %65–80. Tablodaki bir satıra tıkladığında barın her iki tarafına hangi plakaları takman gerektiğini de görürsün."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Bench press 1RM nasıl hesaplanır?",
+            "a": "Isındıktan sonra 3–6 tekrar yapabildiğin bir ağırlıkla seti tamamla, ağırlığı ve tekrarı araca gir. Örneğin 80 kg × 5 tekrar yaklaşık 93 kg 1RM eder."
+          },
+          {
+            "q": "1RM ne sıklıkla test edilmeli?",
+            "a": "Gerçek maksimum denemesi yerine her 4–8 haftada bir ağır setlerden tahmin almak hem daha güvenli hem de yeterlidir."
+          }
+        ]
+      },
+      "bf": {
+        "title": "Vücut Yağ Oranı Hesaplama — Mezura (US Navy) Yöntemi | Cayit Yüksel",
+        "desc": "Bel, boyun ve kalça ölçünle vücut yağ oranını US Navy formülüyle hesapla. Erkek ve kadın için yağ oranı tablosu, yağ ve yağsız kütle.",
+        "h1": "Yağ Oranı\nHesaplama",
+        "sections": [
+          {
+            "h": "Mezura ile yağ oranı nasıl ölçülür?",
+            "p": "Bel çevresini göbek hizasından, boyun çevresini gırtlağın hemen altından ölç; kadınlarda kalçanın en geniş yeri de gerekir. Mezurayı sıkmadan, yere paralel tut ve ölçümü sabah aç karnına yap."
+          },
+          {
+            "h": "US Navy formülü ne kadar doğru?",
+            "p": "Bu yöntem çevre ölçülerinden tahmin yapar ve genellikle birkaç puanlık hata payı vardır. DEXA ya da kaliper kadar hassas değildir; ama aynı koşullarda tekrarlandığında değişimi takip etmek için çok kullanışlıdır."
+          },
+          {
+            "h": "Yağ oranı tablosu",
+            "p": "Erkeklerde %6–14 atletik, %14–18 fit, %18–25 ortalama kabul edilir. Kadınlarda aralıklar daha yukarıdadır: %14–21 atletik, %21–25 fit, %25–32 ortalama."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Erkekler için ideal yağ oranı kaç?",
+            "a": "Sağlık açısından %10–20 arası iyi bir aralıktır. Kas hatlarının belirgin görünmesi genellikle %12'nin altında başlar."
+          },
+          {
+            "q": "Kadınlar için ideal yağ oranı kaç?",
+            "a": "Sağlık açısından %18–28 arası iyi bir aralıktır. Hormonal sağlık için uzun süre %14'ün altında kalmamak önerilir."
+          }
+        ]
+      },
+      "ffmi": {
+        "title": "FFMI Hesaplama — FFMI Nedir, Kaç Olmalı? | Cayit Yüksel",
+        "desc": "Yağsız kütle indeksini (FFMI) hesapla ve kas kütleni boyuna göre değerlendir. FFMI nedir, kaç olmalı, doğal sınır nerede?",
+        "h1": "FFMI\nHesaplama",
+        "sections": [
+          {
+            "h": "FFMI nedir?",
+            "p": "FFMI (Fat-Free Mass Index), yağsız kütlenin boyun karesine bölünmesiyle bulunur. VKİ kas ile yağı ayırt edemezken FFMI doğrudan ne kadar kas taşıdığına bakar; bu yüzden ağırlık çalışanlar için çok daha anlamlıdır."
+          },
+          {
+            "h": "FFMI nasıl hesaplanır?",
+            "p": "Yağsız kütle = kilo × (1 − yağ oranı), FFMI = yağsız kütle / boy². Farklı boylardaki kişileri karşılaştırabilmek için değer 1,80 m boya normalize edilir: normalize FFMI = FFMI + 6,1 × (1,8 − boy)."
+          },
+          {
+            "h": "FFMI kaç olmalı?",
+            "p": "Erkeklerde 18–20 ortalama, 20–22 antrenmanlı, 22–24 ileri seviye kabul edilir. Doğal sporcular için yaklaşık 25 bir üst sınır olarak öne çıkar. Kadınlarda değerler yaklaşık 4 puan aşağıdadır."
+          }
+        ],
+        "faq": [
+          {
+            "q": "FFMI 25 doğal sınır mı?",
+            "a": "1995'te yayımlanan bir çalışmada doğal sporcuların büyük çoğunluğu 25'in altında kalmıştır. Kesin bir kural değildir ama gerçekçi bir referanstır."
+          },
+          {
+            "q": "FFMI için yağ oranımı nereden bileceğim?",
+            "a": "Yağ oranı aracıyla mezura ölçünden tahmin alabilir, sonucu tek tıkla FFMI hesabına aktarabilirsin."
+          }
+        ]
+      },
+      "bmi": {
+        "title": "VKİ Hesaplama — Vücut Kitle İndeksi ve İdeal Kilo | Cayit Yüksel",
+        "desc": "Boy ve kilona göre vücut kitle indeksini (VKİ / BMI) hesapla; boyuna göre sağlıklı kilo aralığını ve ideal kilonu öğren.",
+        "h1": "VKİ ve İdeal Kilo\nHesaplama",
+        "sections": [
+          {
+            "h": "VKİ nasıl hesaplanır?",
+            "p": "VKİ = kilo / boy² (metre). Dünya Sağlık Örgütü sınıflamasına göre 18,5'in altı zayıf, 18,5–24,9 normal, 25–29,9 fazla kilolu, 30 ve üzeri obez kabul edilir."
+          },
+          {
+            "h": "İdeal kilo nasıl bulunur?",
+            "p": "Araç iki yol gösterir: boyuna göre VKİ'nin 18,5–24,9 aralığına denk gelen kilo aralığı ve klinikte sık kullanılan Devine formülü."
+          },
+          {
+            "h": "Spor yapanlar için VKİ yanıltıcı mı?",
+            "p": "Evet. VKİ kas ile yağı ayırt etmez; kas kütlesi yüksek biri \"fazla kilolu\" görünebilir. Ağırlık çalışıyorsan FFMI ve yağ oranı daha doğru bilgi verir."
+          }
+        ],
+        "faq": [
+          {
+            "q": "VKİ 25'in üstündeyse kötü mü?",
+            "a": "Tek başına değil. Bel çevresi, yağ oranı ve kas kütlesiyle birlikte değerlendirilmelidir."
+          },
+          {
+            "q": "Boyuma göre kaç kilo olmalıyım?",
+            "a": "Sağlıklı aralık boyuna göre değişir; 1,80 m için yaklaşık 60–81 kg'dır. Kendi boyunu girerek aralığını görebilirsin."
+          }
+        ]
+      },
+      "water": {
+        "title": "Günlük Su İhtiyacı Hesaplama — Spor Yapanlar İçin | Cayit Yüksel",
+        "desc": "Kilona, antrenman süresine ve havaya göre günlük su ihtiyacını hesapla. Spor yapanlar günde kaç litre su içmeli?",
+        "h1": "Su İhtiyacı\nHesaplama",
+        "sections": [
+          {
+            "h": "Günde kaç litre su içmeliyim?",
+            "p": "Araç kilo başına 35 ml taban alır; her saatlik antrenman için yaklaşık 0,6 litre, sıcak ve nemli havada ek 0,5 litre ekler. 80 kg ve günde 1 saat antrenman yapan biri için bu yaklaşık 3,4 litre eder."
+          },
+          {
+            "h": "Spor yaparken su neden önemli?",
+            "p": "Vücut ağırlığının %2'si kadar sıvı kaybı bile kuvvet ve dayanıklılığı belirgin şekilde düşürebilir. Yeterli su, performansın yanında toparlanma ve sindirim için de gereklidir."
+          },
+          {
+            "h": "Yeterince içip içmediğimi nasıl anlarım?",
+            "p": "En pratik işaret idrar rengidir: açık saman sarısı yeterli, koyu sarı yetersiz demektir. Antrenman öncesi ve sonrası tartılmak terle kaybettiğin sıvıyı gösterir."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Yemeklerdeki su da sayılır mı?",
+            "a": "Evet; sebze, meyve ve çorbalar da sıvı alımına katkı sağlar. Hesaplanan rakam içeceklerle ulaşılacak yaklaşık bir hedeftir."
+          },
+          {
+            "q": "Fazla su içmek zararlı mı?",
+            "a": "Çok kısa sürede aşırı miktarda içmek kandaki sodyumu düşürebilir. Suyu gün içine yayarak içmek en doğrusudur."
+          }
+        ]
+      },
+      "caf": {
+        "title": "Günlük Güvenli Kafein Hesaplama | Cayit Yüksel",
+        "desc": "Kilona göre günlük güvenli kafein sınırını hesapla. Kahve, çay, enerji içeceği ve pre-workout ile bugün ne kadar kafein aldığını takip et.",
+        "h1": "Güvenli Kafein\nHesaplama",
+        "sections": [
+          {
+            "h": "Günde ne kadar kafein güvenli?",
+            "p": "Avrupa Gıda Güvenliği Otoritesi (EFSA), sağlıklı yetişkinler için günde 400 mg'a kadar kafeinin güvenli olduğunu belirtir. Araç sınırı kilona göre de hesaplar ve ikisinden düşük olanı gösterir."
+          },
+          {
+            "h": "Antrenman öncesi kafein",
+            "p": "Antrenmandan 30–60 dakika önce kilo başına yaklaşık 3 mg kafein performansı artırabilir. Pre-workout ürünlerinde tek ölçekte 200 mg ve üzeri kafein olabileceğini unutma."
+          },
+          {
+            "h": "Uyku ve kafein",
+            "p": "Kafeinin etkisi saatlerce sürer; yatmadan en az 6 saat önce kesmek uyku kalitesini korur. Kötü uyku toparlanmayı ve kas gelişimini doğrudan etkiler."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Bir fincan Türk kahvesinde kaç mg kafein var?",
+            "a": "Hazırlanışa göre değişmekle birlikte yaklaşık 50–70 mg kafein bulunur."
+          },
+          {
+            "q": "Hamilelikte kafein güvenli mi?",
+            "a": "EFSA hamilelik ve emzirme döneminde günde 200 mg'ı aşmamayı önerir. Bu dönemde hekiminle görüşmen en doğrusu."
+          }
+        ]
+      }
+    },
+    "allTools": "Tüm araçlar",
+    "articleTag": "Rehber",
+    "faqTitle": "Sık sorulanlar"
   }
 }

@@ -1,7 +1,8 @@
 'use client'
 
-import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type CSSProperties, type MouseEvent, type ReactNode } from 'react'
 import { TOOLS_CSS } from './tools.styles'
+import { TOOL_SLUGS, TOOL_TABS, type ToolTab } from '@/lib/tools'
 
 /* eslint-disable-next-line @typescript-eslint/no-explicit-any */
 type T = Record<string, any>
@@ -10,6 +11,8 @@ interface Props {
   locale: string
   t: T
   heroImage: string
+  /** Araç sayfasında (/araclar/<slug>) açılacak sekme; yoksa genel araçlar sayfası */
+  initialTab?: ToolTab
 }
 
 const WHATSAPP_NUMBER = '905445715543'
@@ -18,12 +21,11 @@ const STORAGE_KEY = 'cylab'
 const DEF = {
   sex: 'm', age: 28, h: 180, w: 80, act: 1.55, goal: 'cut',
   lw: 100, lr: 5, pct: 100, waist: 85, neck: 38, hip: 98, ffbf: 15,
-  train: 60, hot: 0, drinks: {} as Record<number, number>, tab: 'kcal',
+  train: 60, hot: 0, drinks: {} as Record<number, number>, tab: 'kcal' as ToolTab,
 }
 type State = typeof DEF
 type NumKey = 'age' | 'h' | 'w' | 'lw' | 'lr' | 'waist' | 'neck' | 'hip' | 'ffbf' | 'train'
 
-const TABS = ['kcal', 'rm', 'bf', 'ffmi', 'bmi', 'water', 'caf'] as const
 const ACTS = [1.2, 1.375, 1.55, 1.725, 1.9]
 const GOALS = ['cut', 'keep', 'bulk'] as const
 const GOAL_F = { cut: 0.8, keep: 1, bulk: 1.1 } as Record<string, number>
@@ -94,8 +96,8 @@ function rich(str: string, vars: Record<string, string>): ReactNode[] {
   })
 }
 
-export default function Tools({ locale, t, heroImage }: Props) {
-  const [S, setS] = useState<State>(DEF)
+export default function Tools({ locale, t, heroImage, initialTab }: Props) {
+  const [S, setS] = useState<State>(() => ({ ...DEF, tab: initialTab ?? DEF.tab }))
   const loaded = useRef(false)
   const loc = locale === 'tr' ? 'tr-TR' : 'en-US'
   const isTR = locale === 'tr'
@@ -104,17 +106,36 @@ export default function Tools({ locale, t, heroImage }: Props) {
   useEffect(() => {
     try {
       const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null')
-      // eslint-disable-next-line react-hooks/set-state-in-effect
-      if (saved && typeof saved === 'object') setS(s => ({ ...s, ...saved, drinks: { ...(saved.drinks || {}) } }))
+      if (saved && typeof saved === 'object') {
+        const tab = initialTab ?? ((TOOL_TABS as readonly string[]).includes(saved.tab) ? saved.tab : DEF.tab)
+        // eslint-disable-next-line react-hooks/set-state-in-effect
+        setS(s => ({ ...s, ...saved, tab, drinks: { ...(saved.drinks || {}) } }))
+      }
     } catch { /* bozuk kayıt — varsayılanlarla devam */ }
     loaded.current = true
-  }, [])
+  }, [initialTab])
   useEffect(() => {
     if (!loaded.current) return
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(S)) } catch { /* depolama kapalı */ }
   }, [S])
 
   const set = (patch: Partial<State>) => setS(s => ({ ...s, ...patch }))
+  const page = t.pages?.[S.tab] as T | undefined
+  // Bir araca geçilince (ya da araç sayfasında açılınca) hero ve sekme başlığı o araca ait olur
+  const [routed, setRouted] = useState(Boolean(initialTab))
+  const heroPage = routed ? page : undefined
+  useEffect(() => {
+    if (routed && page?.title) document.title = page.title as string
+  }, [routed, page])
+
+  // Sekme değişince adres o aracın sayfasına geçer (sayfa yenilenmeden)
+  const openTab = (e: MouseEvent, k: ToolTab) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
+    e.preventDefault()
+    set({ tab: k })
+    setRouted(true)
+    window.history.replaceState(null, '', `/${locale}/araclar/${TOOL_SLUGS[k]}`)
+  }
   const fmt = (v: number, d = 0) => v.toLocaleString(loc, { minimumFractionDigits: d, maximumFractionDigits: d })
   const pct = (v: number, d = 1) => (isTR ? `%${fmt(v, d)}` : `${fmt(v, d)}%`)
 
@@ -222,8 +243,8 @@ export default function Tools({ locale, t, heroImage }: Props) {
         <div className="t-hero-img" style={{ backgroundImage: `url(${heroImage})` }} />
         <div className="t-wrap">
           <p className="t-tag">{t.tag}</p>
-          <h1>{(t.h1 as string).split('\n').map((line, i) => <span key={i}><i>{line}</i></span>)}</h1>
-          <p className="t-sub">{t.sub}</p>
+          <h1 key={heroPage ? S.tab : 'hub'}>{((heroPage ? heroPage.h1 : t.h1) as string).split('\n').map((line, i) => <span key={i}><i>{line}</i></span>)}</h1>
+          <p className="t-sub">{heroPage ? heroPage.desc : t.sub}</p>
         </div>
       </div>
       <div className="t-ruler" aria-hidden="true"><div /></div>
@@ -243,10 +264,10 @@ export default function Tools({ locale, t, heroImage }: Props) {
       <div className="t-body">
         <div className="t-wrap">
           <div className="t-rail" role="tablist" aria-label={t.toolsLabel}>
-            {TABS.map(k => (
-              <button key={k} role="tab" aria-selected={S.tab === k} className={S.tab === k ? 'on' : ''} onClick={() => set({ tab: k })}>
+            {TOOL_TABS.map(k => (
+              <a key={k} href={`/${locale}/araclar/${TOOL_SLUGS[k]}`} role="tab" aria-selected={S.tab === k} className={S.tab === k ? 'on' : ''} onClick={e => openTab(e, k)}>
                 <span className="n">{t.tabs[k]}</span><span className="v">{railVal[k]}</span>
-              </button>
+              </a>
             ))}
           </div>
 
@@ -478,6 +499,20 @@ export default function Tools({ locale, t, heroImage }: Props) {
                 <a className="btn-primary t-ghost" href={waUrl} target="_blank" rel="noopener noreferrer">{t.cta.wa}</a>
               </div>
             </div>
+
+            {page && (
+              <article className="t-article">
+                <p className="t-tag">{t.articleTag}</p>
+                {(page.sections as T[]).map((sec, i) => (
+                  <section key={i}><h2>{sec.h}</h2><p>{sec.p}</p></section>
+                ))}
+                <h2>{t.faqTitle}</h2>
+                <dl>
+                  {(page.faq as T[]).map((f, i) => (<div key={i}><dt>{f.q}</dt><dd>{f.a}</dd></div>))}
+                </dl>
+                {initialTab && <a className="t-link" href={`/${locale}/araclar`}>← {t.allTools}</a>}
+              </article>
+            )}
           </div>
         </div>
       </div>
