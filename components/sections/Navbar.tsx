@@ -67,6 +67,7 @@ export default function Navbar({ locale, messages, content }: Props) {
     { label: t.about,    href: `/${locale}/hakkimda` },
     { label: t.packages, href: `/${locale}/paketler` },
     { label: t.tools,    href: `/${locale}/araclar` },
+    { label: t.workout,  href: `https://antrenma.cayityuksel.com/${locale}/` },
     { label: t.apply,    href: `/${locale}/basvuru` },
     { label: t.faq,      href: `/${locale}/sss` },
     { label: t.contact,  href: `/${locale}/iletisim` },
@@ -225,16 +226,17 @@ export default function Navbar({ locale, messages, content }: Props) {
         @media (min-width: 380px) {
           .navbar-logo-text { font-size: 36px !important; }
         }
-        /* 8 link 1280px altında sığmıyor — o genişliğe kadar hamburger */
+        /* 9 link 1280px altında sığmıyor — o genişliğe kadar hamburger */
         @media (min-width: 1280px) {
-          .navbar-links     { display: flex; gap: 18px; }
+          .navbar-links     { display: flex; gap: 10px; }
           .navbar-cta       { display: inline-flex !important; }
           .navbar-hamburger { display: none; }
           .navbar-overlay   { display: none !important; }
           .navbar-nav { padding: 0 32px !important; }
         }
         @media (min-width: 1440px) {
-          .navbar-links { gap: 32px; }
+          .navbar-nav { max-width: 1440px !important; }
+          .navbar-links { gap: 20px; }
         }
       `}</style>
     </>
