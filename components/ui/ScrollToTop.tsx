@@ -21,7 +21,6 @@ export default function ScrollToTop({ locale = 'tr' }: { locale?: string }) {
         className="scroll-to-top"
         style={{
           position: 'fixed',
-          right: '24px',
           zIndex: 9998,
           width: '44px',
           height: '44px',
@@ -56,12 +55,8 @@ export default function ScrollToTop({ locale = 'tr' }: { locale?: string }) {
       </button>
 
       <style>{`
-        /* Masaüstü: bottom 24px */
-        .scroll-to-top { bottom: 24px; }
-        /* Mobil: WhatsApp butonunun üstünde — bottom 78px (44px buton + 24px gap + 10px) */
-        @media (max-width: 1023px) {
-          .scroll-to-top { bottom: 78px; }
-        }
+        /* WhatsApp butonunun solunda; üstünde konuşma balonu var */
+        .scroll-to-top { right: 88px; bottom: 28px; }
       `}</style>
     </>
   )

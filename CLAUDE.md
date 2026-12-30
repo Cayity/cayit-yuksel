@@ -14,7 +14,7 @@ Cayit Yüksel (Level 1 Bodybuilding Coach) için TR/EN ikidilli online koçluk t
 /[locale]/                — Ana sayfa
 /[locale]/hakkimda        — Hakkımda
 /[locale]/paketler        — Paketler (ayrı sayfa, hero'lu)
-/[locale]/basvuru         — 9 bölümlü başvuru formu (client component)
+/[locale]/basvuru         — 8 bölümlü başvuru formu (client component)
 /[locale]/sss             — Sıkça Sorulan Sorular
 /[locale]/iletisim        — İletişim sayfası
 /[locale]/araclar         — Hesaplama araçları (CY LAB: kalori/makro, 1RM, yağ oranı, FFMI, VKİ, su, kafein — components/sections/Tools.tsx, metinler messages/*.json → tools)
